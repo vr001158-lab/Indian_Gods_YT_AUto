@@ -148,22 +148,32 @@ class TestWatermarkExclusionAndReplacement(unittest.TestCase):
     CLEAN_REPLACEMENT = "assets/gods/ganesha/20837852b7fe042b03cf0421442a16fa.jpg"
 
     def setUp(self):
-        from src.assets.approval_registry import get_trusted_registry, TrustedAssetApprovalRecord
+        from src.assets.approval_registry import get_trusted_registry, TrustedAssetApprovalRecord, compute_file_sha256
         reg = get_trusted_registry()
-        reg.register_record(
-            TrustedAssetApprovalRecord(
-                record_id="APPR-REV-GANESHA-0070",
-                exact_rel_path=self.CLEAN_REPLACEMENT,
-                canonical_deity="ganesha",
-                avatar="ganesha",
-                approval_status="APPROVED",
-                provenance="Test clean replacement",
-                aspect_ratio="9:16",
-                content_type="image",
-                reviewer="REV-TEST-01",
-                review_timestamp="2026-11-20T10:00:00Z",
-            )
+        sha = compute_file_sha256(self.CLEAN_REPLACEMENT) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        rec = TrustedAssetApprovalRecord(
+            record_id="APPR-REV-GANESHA-0070",
+            exact_rel_path=self.CLEAN_REPLACEMENT,
+            canonical_deity="ganesha",
+            avatar="ganesha",
+            approval_status="APPROVED",
+            provenance="Test clean replacement",
+            aspect_ratio="9:16",
+            content_type="image",
+            reviewer="REV-TEST-01",
+            review_timestamp="2026-11-20T10:00:00Z",
+            sha256=sha,
         )
+        source_dec = {
+            "decision": "APPROVED",
+            "reviewer": "REV-TEST-01",
+            "candidate_deity": "ganesha",
+            "candidate_avatar": "ganesha",
+            "asset_path": self.CLEAN_REPLACEMENT,
+            "sha256": sha,
+            "timestamp": "2026-11-20T10:00:00Z",
+        }
+        reg.register_record(rec, source_decision=source_dec)
 
     def tearDown(self):
         from src.assets.approval_registry import get_trusted_registry

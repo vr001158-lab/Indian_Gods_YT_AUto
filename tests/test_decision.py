@@ -209,21 +209,38 @@ def _seed_decision_test_records():
         ("assets/gods/lord_vishnu/test_v.jpg", "lord_vishnu"),
         ("assets/gods/santoshi_ma/test_sm.jpg", "santoshi_ma"),
         ("assets/gods/annapurneshwari/test_ap.jpg", "annapurneshwari"),
+        ("assets/gods/surya/test_su.jpg", "surya"),
+        ("assets/gods/kaal_bhairav/test_kb.jpg", "kaal_bhairav"),
+        ("assets/gods/shani/test_shani.jpg", "shani"),
+        ("assets/gods/kali/test_kali.jpg", "kali"),
+        ("assets/gods/subramanya/test_sub.jpg", "subramanya"),
+        ("assets/gods/budha/test_budha.jpg", "budha"),
+        ("assets/gods/parvathi/test_parvathi.jpg", "parvathi"),
+        ("assets/gods/chandra/test_chandra.jpg", "chandra"),
     ]
     for p, d in seeds:
-        reg.register_record(
-            TrustedAssetApprovalRecord(
-                record_id=f"APPR-DEC-{d.upper()}-001",
-                exact_rel_path=p,
-                canonical_deity=d,
-                approval_status="APPROVED",
-                provenance="Decision test seed record",
-                aspect_ratio="9:16",
-                content_type="image",
-                reviewer="REV-TEST-01",
-                review_timestamp="2026-11-20T10:00:00Z",
-            )
+        sha = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        rec = TrustedAssetApprovalRecord(
+            record_id=f"APPR-DEC-{d.upper()}-001",
+            exact_rel_path=p,
+            canonical_deity=d,
+            approval_status="APPROVED",
+            provenance="Decision test seed record",
+            aspect_ratio="9:16",
+            content_type="image",
+            reviewer="REV-TEST-01",
+            review_timestamp="2026-11-20T10:00:00Z",
+            sha256=sha,
         )
+        source_dec = {
+            "decision": "APPROVED",
+            "reviewer": "REV-TEST-01",
+            "candidate_deity": d,
+            "asset_path": p,
+            "sha256": sha,
+            "timestamp": "2026-11-20T10:00:00Z",
+        }
+        reg.register_record(rec, source_decision=source_dec)
 
 
 def _cleanup_decision_test_records():
@@ -287,6 +304,20 @@ class TestDecisionPipeline(unittest.TestCase):
         decision = run_decision_pipeline([c_mock, c_real], min_score=60, save=False)
         self.assertTrue(decision["approved_for_generation"])
         self.assertEqual(decision["selected_topic"], "Real Topic")
+
+    def test_sunday_scheduled_deity_fails_closed_when_assets_missing(self):
+        """On Sunday when neither Surya nor Kaal Bhairav has assets, pipeline fails closed."""
+        from src.decision.weekday_deity import KOLKATA_TZ
+        from datetime import datetime
+        sunday_dt = datetime(2026, 11, 22, 12, 0, tzinfo=KOLKATA_TZ)
+        with patch("src.assets.approval_registry.TrustedAssetApprovalRegistry.has_approved_assets_for_deity", return_value=False), \
+             patch("src.decision.weekday_deity.get_current_kolkata_datetime", return_value=sunday_dt), \
+             patch("src.decision.report.get_current_kolkata_datetime", return_value=sunday_dt):
+            c1 = _make_candidate("Valid Topic on Sunday", overall_score=75)
+            decision = run_decision_pipeline([c1], min_score=60, save=False)
+            self.assertFalse(decision["approved_for_generation"])
+            self.assertIn("Generation skipped", decision["reason"])
+            self.assertIn("Sunday", decision["reason"])
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -414,6 +445,23 @@ class TestDecisionCLI(unittest.TestCase):
         self.assertFalse(validate_candidate(c_mock)[0])
         self.assertFalse(validate_candidate(c_low_conf)[0])
         self.assertFalse(validate_candidate(c_low_score)[0])
+
+    def test_cli_on_sunday_exits_2_when_assets_missing(self):
+        """On Sunday when no approved assets exist, CLI exits with code 2."""
+        from src.decision.weekday_deity import KOLKATA_TZ
+        from datetime import datetime
+        sunday_dt = datetime(2026, 11, 22, 12, 0, tzinfo=KOLKATA_TZ)
+        f = self.research_dir / "research_results_20260813_120000.json"
+        c = _make_candidate("Sunday Topic", overall_score=85)
+        f.write_text(json.dumps([c]), encoding="utf-8")
+
+        with patch("src.assets.approval_registry.TrustedAssetApprovalRegistry.has_approved_assets_for_deity", return_value=False), \
+             patch("src.decision.weekday_deity.get_current_kolkata_datetime", return_value=sunday_dt), \
+             patch("src.decision.report.get_current_kolkata_datetime", return_value=sunday_dt), \
+             patch("sys.argv", ["run_decision.py", "--no-save"]), \
+             patch("sys.exit") as mock_exit:
+            run_decision.main()
+            mock_exit.assert_called_once_with(2)
 
 
 if __name__ == "__main__":

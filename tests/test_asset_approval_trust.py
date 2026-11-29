@@ -23,7 +23,9 @@ from pathlib import Path
 from src.assets.approval_registry import (
     TrustedAssetApprovalRecord,
     TrustedAssetApprovalRegistry,
+    compute_file_sha256,
     get_trusted_registry,
+    is_retrospective_reviewer,
     normalize_repo_path,
 )
 from src.assets.manifest import load_landscape_asset_manifest
@@ -134,8 +136,9 @@ class TestAssetApprovalTrustModel(unittest.TestCase):
         self.assertIn("lacks an explicit trusted asset approval record", qa_msg)
 
     def test_07_exact_approved_asset_for_correct_deity_is_accepted(self):
-        """7. Exact approved asset for correct deity is accepted."""
+        """7. Exact approved asset with matching valid source decision for correct deity is accepted."""
         approved_path = "assets/gods/hanuman/01ad7740cff3eb6dc2423c8e01babae5.jpg"
+        sha = compute_file_sha256(approved_path) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         test_rec = TrustedAssetApprovalRecord(
             record_id="APPR-TEST-HANUMAN-0001",
             exact_rel_path=approved_path,
@@ -144,8 +147,17 @@ class TestAssetApprovalTrustModel(unittest.TestCase):
             provenance="Manual review: 2026-11-20",
             reviewer="REV-HUMAN-01",
             review_timestamp="2026-11-20T12:00:00Z",
+            sha256=sha,
         )
-        self.registry.register_record(test_rec)
+        source_dec = {
+            "decision": "APPROVED",
+            "reviewer": "REV-HUMAN-01",
+            "candidate_deity": "hanuman",
+            "asset_path": approved_path,
+            "sha256": sha,
+            "timestamp": "2026-11-20T12:00:00Z",
+        }
+        self.registry.register_record(test_rec, source_decision=source_dec)
 
         is_appr, reason, rec = self.registry.is_asset_approved(approved_path, deity="hanuman")
         self.assertTrue(is_appr)
@@ -162,6 +174,7 @@ class TestAssetApprovalTrustModel(unittest.TestCase):
     def test_08_same_asset_rejected_for_another_deity(self):
         """8. Same approved asset rejected for another deity (DEITY_MISMATCH)."""
         approved_path = "assets/gods/hanuman/01ad7740cff3eb6dc2423c8e01babae5.jpg"
+        sha = compute_file_sha256(approved_path) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         test_rec = TrustedAssetApprovalRecord(
             record_id="APPR-TEST-HANUMAN-0001",
             exact_rel_path=approved_path,
@@ -170,8 +183,17 @@ class TestAssetApprovalTrustModel(unittest.TestCase):
             provenance="Manual review: 2026-11-20",
             reviewer="REV-HUMAN-01",
             review_timestamp="2026-11-20T12:00:00Z",
+            sha256=sha,
         )
-        self.registry.register_record(test_rec)
+        source_dec = {
+            "decision": "APPROVED",
+            "reviewer": "REV-HUMAN-01",
+            "candidate_deity": "hanuman",
+            "asset_path": approved_path,
+            "sha256": sha,
+            "timestamp": "2026-11-20T12:00:00Z",
+        }
+        self.registry.register_record(test_rec, source_decision=source_dec)
 
         # Attempt to use approved Hanuman artwork for Lord Shiva
         is_appr, reason, rec = self.registry.is_asset_approved(approved_path, deity="lord_shiva")
@@ -329,6 +351,247 @@ class TestAssetApprovalTrustModel(unittest.TestCase):
         self.assertFalse(is_appr)
         self.assertIn("lacks an explicit trusted asset approval record", reason)
         self.assertIsNone(rec)
+
+    def test_17_approved_registry_with_proposed_source_rejected(self):
+        """17. Regression: APPROVED registry + PROPOSED_FOR_APPROVAL source = rejected."""
+        test_path = "assets/gods/hanuman/01ad7740cff3eb6dc2423c8e01babae5.jpg"
+        sha = compute_file_sha256(test_path) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        test_rec = TrustedAssetApprovalRecord(
+            record_id="APPR-TEST-PROP-001",
+            exact_rel_path=test_path,
+            canonical_deity="hanuman",
+            approval_status="APPROVED",
+            provenance="Review proposal check",
+            reviewer="REV-HUMAN-01",
+            review_timestamp="2026-11-20T12:00:00Z",
+            sha256=sha,
+        )
+        # Source decision has decision="PROPOSED_FOR_APPROVAL"
+        source_dec = {
+            "decision": "PROPOSED_FOR_APPROVAL",
+            "candidate_deity": "hanuman",
+            "asset_path": test_path,
+            "sha256": sha,
+            "timestamp": "2026-11-20T12:00:00Z",
+        }
+        self.registry.register_record(test_rec, source_decision=source_dec)
+
+        is_appr, reason, rec = self.registry.is_asset_approved(test_path, deity="hanuman")
+        self.assertFalse(is_appr)
+        self.assertIn("PROPOSED_FOR_APPROVAL", reason)
+        self.assertIn("cannot grant trusted approval", reason)
+
+    def test_18_approved_registry_with_missing_source_rejected(self):
+        """18. Regression: APPROVED registry + missing source = rejected."""
+        test_path = "assets/gods/hanuman/01ad7740cff3eb6dc2423c8e01babae5.jpg"
+        sha = compute_file_sha256(test_path) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        test_rec = TrustedAssetApprovalRecord(
+            record_id="APPR-TEST-MISSING-SRC-001",
+            exact_rel_path=test_path,
+            canonical_deity="hanuman",
+            approval_status="APPROVED",
+            provenance="Missing source check",
+            reviewer="REV-HUMAN-01",
+            review_timestamp="2026-11-20T12:00:00Z",
+            sha256=sha,
+        )
+        # Register record without providing any source decision
+        self.registry.register_record(test_rec)
+        # Ensure source decisions has no entry for this path
+        norm = normalize_repo_path(test_path)
+        if norm.lower() in self.registry._source_decisions:
+            del self.registry._source_decisions[norm.lower()]
+
+        is_appr, reason, rec = self.registry.is_asset_approved(test_path, deity="hanuman")
+        self.assertFalse(is_appr)
+        self.assertIn("source evidence missing", reason.lower())
+
+    def test_19_synthetic_retrospective_reviewer_rejected(self):
+        """19. Regression: Synthetic retrospective reviewer = rejected."""
+        test_path = "assets/gods/hanuman/01ad7740cff3eb6dc2423c8e01babae5.jpg"
+        sha = compute_file_sha256(test_path) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+        # 1. Registering with synthetic retrospective reviewer must raise ValueError
+        with self.assertRaises(ValueError) as cm:
+            self.registry.register_record(
+                TrustedAssetApprovalRecord(
+                    record_id="APPR-TEST-RETRO-001",
+                    exact_rel_path=test_path,
+                    canonical_deity="hanuman",
+                    approval_status="APPROVED",
+                    provenance="Retrospectively attested",
+                    reviewer="REV-OPERATOR-RETROSPECTIVE-20261117",
+                    review_timestamp="2026-11-20T12:00:00Z",
+                    sha256=sha,
+                )
+            )
+        self.assertIn("retrospective", str(cm.exception).lower())
+
+        # 2. Even if a record exists in the store with a retrospective reviewer, is_asset_approved rejects it
+        raw_rec = TrustedAssetApprovalRecord(
+            record_id="APPR-TEST-RAW-RETRO",
+            exact_rel_path=test_path,
+            canonical_deity="hanuman",
+            approval_status="APPROVED",
+            provenance="Retrospective operator attestation",
+            reviewer="REV-OPERATOR-RETROSPECTIVE-20261117",
+            review_timestamp="2026-11-20T12:00:00Z",
+            sha256=sha,
+        )
+        self.registry._records_by_path[normalize_repo_path(test_path).lower()] = raw_rec
+        is_appr, reason, _ = self.registry.is_asset_approved(test_path, deity="hanuman")
+        self.assertFalse(is_appr)
+        self.assertIn("retrospective", reason.lower())
+
+    def test_20_missing_reviewer_rejected(self):
+        """20. Regression: Missing reviewer = rejected."""
+        test_path = "assets/gods/hanuman/01ad7740cff3eb6dc2423c8e01babae5.jpg"
+        sha = compute_file_sha256(test_path) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+        # 1. Registering with missing reviewer raises ValueError
+        with self.assertRaises(ValueError):
+            self.registry.register_record(
+                TrustedAssetApprovalRecord(
+                    record_id="APPR-TEST-NO-REV",
+                    exact_rel_path=test_path,
+                    canonical_deity="hanuman",
+                    approval_status="APPROVED",
+                    provenance="Review without reviewer",
+                    reviewer="",
+                    review_timestamp="2026-11-20T12:00:00Z",
+                    sha256=sha,
+                )
+            )
+
+        # 2. Source decision missing reviewer fails closed in is_asset_approved
+        test_rec = TrustedAssetApprovalRecord(
+            record_id="APPR-TEST-NO-SRC-REV",
+            exact_rel_path=test_path,
+            canonical_deity="hanuman",
+            approval_status="APPROVED",
+            provenance="Valid registry reviewer",
+            reviewer="REV-HUMAN-01",
+            review_timestamp="2026-11-20T12:00:00Z",
+            sha256=sha,
+        )
+        source_dec = {
+            "decision": "APPROVED",
+            "reviewer": "",  # Missing reviewer in source
+            "candidate_deity": "hanuman",
+            "asset_path": test_path,
+            "sha256": sha,
+            "timestamp": "2026-11-20T12:00:00Z",
+        }
+        self.registry.register_record(test_rec, source_decision=source_dec)
+        is_appr, reason, _ = self.registry.is_asset_approved(test_path, deity="hanuman")
+        self.assertFalse(is_appr)
+        self.assertIn("reviewer", reason.lower())
+
+    def test_21_wrong_asset_hash_rejected(self):
+        """21. Regression: Wrong asset hash = rejected."""
+        test_path = "assets/gods/hanuman/01ad7740cff3eb6dc2423c8e01babae5.jpg"
+        wrong_sha = "0000000000000000000000000000000000000000000000000000000000000000"
+        test_rec = TrustedAssetApprovalRecord(
+            record_id="APPR-TEST-WRONG-HASH",
+            exact_rel_path=test_path,
+            canonical_deity="hanuman",
+            approval_status="APPROVED",
+            provenance="Manual review",
+            reviewer="REV-HUMAN-01",
+            review_timestamp="2026-11-20T12:00:00Z",
+            sha256=wrong_sha,
+        )
+        source_dec = {
+            "decision": "APPROVED",
+            "reviewer": "REV-HUMAN-01",
+            "candidate_deity": "hanuman",
+            "asset_path": test_path,
+            "sha256": wrong_sha,
+            "timestamp": "2026-11-20T12:00:00Z",
+        }
+        self.registry.register_record(test_rec, source_decision=source_dec)
+        is_appr, reason, _ = self.registry.is_asset_approved(test_path, deity="hanuman")
+        self.assertFalse(is_appr)
+        self.assertIn("sha256", reason.lower())
+
+    def test_22_wrong_asset_path_rejected(self):
+        """22. Regression: Wrong asset path = rejected."""
+        test_path = "assets/gods/hanuman/01ad7740cff3eb6dc2423c8e01babae5.jpg"
+        sha = compute_file_sha256(test_path) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        test_rec = TrustedAssetApprovalRecord(
+            record_id="APPR-TEST-WRONG-PATH",
+            exact_rel_path=test_path,
+            canonical_deity="hanuman",
+            approval_status="APPROVED",
+            provenance="Manual review",
+            reviewer="REV-HUMAN-01",
+            review_timestamp="2026-11-20T12:00:00Z",
+            sha256=sha,
+        )
+        # Source decision path contradicts registry path
+        source_dec = {
+            "decision": "APPROVED",
+            "reviewer": "REV-HUMAN-01",
+            "candidate_deity": "hanuman",
+            "asset_path": "assets/gods/hanuman/different_artwork.jpg",
+            "sha256": sha,
+            "timestamp": "2026-11-20T12:00:00Z",
+        }
+        self.registry.register_record(test_rec, source_decision=source_dec)
+        is_appr, reason, _ = self.registry.is_asset_approved(test_path, deity="hanuman")
+        self.assertFalse(is_appr)
+        self.assertIn("contradicts", reason.lower())
+
+    def test_23_genuine_explicit_approval_accepted(self):
+        """23. Regression: Genuine explicit approval with matching hash, path, and reviewer = accepted."""
+        test_path = "assets/gods/hanuman/01ad7740cff3eb6dc2423c8e01babae5.jpg"
+        sha = compute_file_sha256(test_path) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        test_rec = TrustedAssetApprovalRecord(
+            record_id="APPR-TEST-GENUINE-001",
+            exact_rel_path=test_path,
+            canonical_deity="hanuman",
+            approval_status="APPROVED",
+            provenance="Genuine manual human review",
+            reviewer="REV-HUMAN-AUDITOR-01",
+            review_timestamp="2026-11-24T12:00:00Z",
+            sha256=sha,
+        )
+        source_dec = {
+            "decision": "APPROVED",
+            "reviewer": "REV-HUMAN-AUDITOR-01",
+            "candidate_deity": "hanuman",
+            "asset_path": test_path,
+            "sha256": sha,
+            "timestamp": "2026-11-24T12:00:00Z",
+        }
+        self.registry.register_record(test_rec, source_decision=source_dec)
+
+        is_appr, reason, rec = self.registry.is_asset_approved(test_path, deity="hanuman")
+        self.assertTrue(is_appr)
+        self.assertIsNotNone(rec)
+        self.assertEqual(rec.reviewer, "REV-HUMAN-AUDITOR-01")
+        self.assertEqual(rec.approval_status, "APPROVED")
+        self.assertEqual(rec.sha256, sha)
+
+    def test_24_existing_deity_identity_and_publishing_security_checks_active(self):
+        """24. Regression: Existing deity identity and publishing security checks remain active."""
+        # Unapproved asset fails QA consistency check
+        unapproved_item = {
+            "path": "assets/gods/lord_shiva/unapproved_security_test.png",
+            "verification_status": "unverified",
+            "approval_status": "UNAPPROVED",
+            "canonical_deity": "lord_shiva",
+        }
+        visual_map = {"visual_scenes": [{"scene": 1, **unapproved_item}]}
+        qa_ok, qa_msg = check_deity_identity_consistency(
+            decision={"selected_topic": "Secrets of Shiva", "deity": "lord_shiva"},
+            script={"title": "శివుని రహస్యాలు"},
+            visual_map=visual_map,
+            video_map={},
+            thumbnail_meta=None,
+        )
+        self.assertFalse(qa_ok)
+        self.assertIn("unverified", qa_msg.lower())
 
 
 if __name__ == "__main__":

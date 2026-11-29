@@ -850,10 +850,10 @@ def build_dashboard_html(
 
     function recordApprovedDecision(relPath, btnElem) {{
       let reviewer = localStorage.getItem("DDD_REVIEWER_ID");
-      if (!reviewer || !reviewer.trim()) {{
-        reviewer = prompt("Enter human reviewer identity (Name or Reviewer ID) to record explicit approval:");
-        if (!reviewer || !reviewer.trim()) {{
-          alert("Explicit approval requires a valid human reviewer identity.");
+      if (!reviewer || !reviewer.trim() || reviewer.trim().toUpperCase().includes("RETROSPECTIVE") || reviewer.trim().startsWith("REV-OPERATOR-RETROSPECTIVE-")) {{
+        reviewer = prompt("Enter genuine human reviewer identity (Name or Reviewer ID) to record explicit approval:");
+        if (!reviewer || !reviewer.trim() || reviewer.trim().toUpperCase().includes("RETROSPECTIVE") || reviewer.trim().startsWith("REV-OPERATOR-RETROSPECTIVE-")) {{
+          alert("Explicit approval requires a valid human reviewer identity. Retrospective operator identities are strictly rejected.");
           return;
         }}
         localStorage.setItem("DDD_REVIEWER_ID", reviewer.trim());
@@ -876,6 +876,8 @@ def build_dashboard_html(
         DECISIONS[relPath] = {{
           decision: "APPROVED",
           reviewer: reviewer.trim(),
+          asset_path: relPath,
+          sha256: item && item.sha256 ? item.sha256 : "",
           candidate_deity: item ? item.candidate_deity : "unknown",
           candidate_avatar: item ? item.candidate_avatar : null,
           aspect_ratio: item ? item.aspect_ratio : "unknown",
@@ -890,6 +892,11 @@ def build_dashboard_html(
     }}
 
     function recordDecision(relPath, decisionType, btnElem) {{
+      // Guard: PROPOSED_FOR_APPROVAL and other review statuses must NEVER be recorded as APPROVED
+      if (decisionType === "APPROVED") {{
+        return recordApprovedDecision(relPath, btnElem);
+      }}
+
       const card = btnElem.closest(".card");
       const notesInput = card.querySelector(".review-notes");
       const item = INVENTORY.find(i => i.rel_path === relPath);
@@ -907,6 +914,8 @@ def build_dashboard_html(
         btnElem.classList.add("selected");
         DECISIONS[relPath] = {{
           decision: decisionType,
+          asset_path: relPath,
+          sha256: item && item.sha256 ? item.sha256 : "",
           candidate_deity: item ? item.candidate_deity : "unknown",
           candidate_avatar: item ? item.candidate_avatar : null,
           aspect_ratio: item ? item.aspect_ratio : "unknown",
@@ -966,7 +975,7 @@ def build_dashboard_html(
         exported_at: new Date().toISOString(),
         total_decisions: count,
         summary: summary,
-        warning: "REVIEW DECISIONS ONLY. Must be audited before adding to TrustedAssetApprovalRegistry.",
+        warning: "REVIEW DECISIONS ONLY. Must be audited before adding to TrustedAssetApprovalRegistry. PROPOSED_FOR_APPROVAL does not grant trusted approval.",
         decisions: DECISIONS
       }};
 

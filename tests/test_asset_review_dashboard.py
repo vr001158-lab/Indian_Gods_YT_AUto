@@ -328,12 +328,16 @@ class TestAssetReviewDashboard(unittest.TestCase):
         self.assertEqual(len(registry.get_builtin_records()), 0, "Built-in catalog must remain empty")
         self.assertGreater(len(registry._records_by_path), 0, "Expected approved records in trusted registry")
 
-        # 2. All records have APPROVED status, reviewer provenance, and review timestamps
+        # 2. Security invariant: Retrospective records and records without explicit APPROVED source decisions fail closed
         for norm_path, record in registry._records_by_path.items():
             self.assertEqual(record.approval_status, "APPROVED", f"Record {record.record_id} status must be APPROVED")
             self.assertTrue(record.reviewer and str(record.reviewer).strip(), f"Record {record.record_id} missing reviewer")
             self.assertTrue(record.review_timestamp and str(record.review_timestamp).strip(), f"Record {record.record_id} missing timestamp")
-            self.assertTrue(record.provenance and "Retrospectively attested" in record.provenance, f"Record {record.record_id} missing provenance")
+            # If the record has a synthetic retrospective reviewer or unapproved source decision, is_asset_approved MUST reject it
+            if "RETROSPECTIVE" in (record.reviewer or "").upper():
+                approved, reason, _ = registry.is_asset_approved(norm_path, deity=record.canonical_deity)
+                self.assertFalse(approved, f"Record {record.record_id} with retrospective reviewer was unexpectedly approved")
+                self.assertIn("retrospective", reason.lower())
 
         # 3. Controlled rejected candidates are not promoted into the approval registry
         simulated_rejected_candidates = [

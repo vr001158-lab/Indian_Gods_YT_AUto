@@ -62,16 +62,28 @@ class TestPhase3Remediation(unittest.TestCase):
 
     def test_02_explicitly_approved_records_enter_only_with_valid_evidence(self):
         """Only explicitly approved records with reviewer and timestamp enter."""
+        from src.assets.approval_registry import compute_file_sha256
+        test_path = "assets/gods/hanuman/01ad7740cff3eb6dc2423c8e01babae5.jpg"
+        sha = compute_file_sha256(test_path) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         rec = TrustedAssetApprovalRecord(
             record_id="APPR-VALID-001",
-            exact_rel_path="assets/gods/hanuman/01ad7740cff3eb6dc2423c8e01babae5.jpg",
+            exact_rel_path=test_path,
             canonical_deity="hanuman",
             approval_status="APPROVED",
             provenance="Human review completed",
             reviewer="HUMAN-AUDITOR-01",
             review_timestamp="2026-11-20T12:00:00Z",
+            sha256=sha,
         )
-        self.registry.register_record(rec)
+        source_dec = {
+            "decision": "APPROVED",
+            "reviewer": "HUMAN-AUDITOR-01",
+            "candidate_deity": "hanuman",
+            "asset_path": test_path,
+            "sha256": sha,
+            "timestamp": "2026-11-20T12:00:00Z",
+        }
+        self.registry.register_record(rec, source_decision=source_dec)
         is_appr, reason, stored = self.registry.is_asset_approved(
             "assets/gods/hanuman/01ad7740cff3eb6dc2423c8e01babae5.jpg",
             deity="hanuman"

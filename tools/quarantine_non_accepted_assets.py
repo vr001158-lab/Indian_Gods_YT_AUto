@@ -21,6 +21,7 @@ from typing import Any
 from src.assets.approval_registry import (
     _BUILTIN_TRUSTED_APPROVAL_RECORDS,
     TrustedAssetApprovalRecord,
+    is_retrospective_reviewer,
     normalize_repo_path,
 )
 
@@ -46,12 +47,14 @@ def run_quarantine_and_approval_sync(
     decisions: dict[str, dict[str, Any]] = data.get("decisions", {})
     print(f"Loaded {len(decisions)} human review decisions from {d_path}")
 
-    # 2. Extract explicitly approved assets (decision == 'APPROVED' with verified reviewer)
+    # 2. Extract explicitly approved assets (decision == 'APPROVED' with verified non-retrospective reviewer)
     # PROPOSED_FOR_APPROVAL does NOT grant trusted approval; it represents pending review.
     accepted_decisions = {
         path: dec
         for path, dec in decisions.items()
-        if dec.get("decision") == "APPROVED" and dec.get("reviewer", "").strip()
+        if dec.get("decision") == "APPROVED"
+        and dec.get("reviewer", "").strip()
+        and not is_retrospective_reviewer(dec.get("reviewer"))
     }
     pending_decisions = {
         path: dec
@@ -106,6 +109,7 @@ def run_quarantine_and_approval_sync(
             aspect_ratio=dec.get("aspect_ratio"),
             content_type=c_type,
             scene_description=description,
+            sha256=dec.get("sha256"),
         )
         approval_records_dicts.append(rec.to_dict())
         accepted_normalized_set.add(norm.lower())

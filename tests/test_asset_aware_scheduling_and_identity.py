@@ -64,25 +64,38 @@ class TestAssetAwareSchedulingAndIdentity(unittest.TestCase):
             ("assets/gods/subramanya/test_sub.jpg", "subramanya"),
             ("assets/gods/parvathi/test_p.jpg", "parvathi"),
             ("assets/gods/lakshmi_devi/test_l.jpg", "lakshmi_devi"),
+            ("assets/gods/kali/test_kal.jpg", "kali"),
         ]
-        from src.assets.approval_registry import TrustedAssetApprovalRecord
+        from src.assets.approval_registry import TrustedAssetApprovalRecord, compute_file_sha256
         for p, d in test_records:
-            self.registry.register_record(
-                TrustedAssetApprovalRecord(
-                    record_id=f"APPR-TEST-{d.upper()}-001",
-                    exact_rel_path=p,
-                    canonical_deity=d,
-                    approval_status="APPROVED",
-                    provenance="Test suite approved asset",
-                    reviewer="REV-TEST-01",
-                    review_timestamp="2026-11-20T12:00:00Z",
-                )
+            sha = compute_file_sha256(p) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            rec = TrustedAssetApprovalRecord(
+                record_id=f"APPR-TEST-{d.upper()}-001",
+                exact_rel_path=p,
+                canonical_deity=d,
+                approval_status="APPROVED",
+                provenance="Test suite approved asset",
+                reviewer="REV-TEST-01",
+                review_timestamp="2026-11-20T12:00:00Z",
+                sha256=sha,
             )
+            source_dec = {
+                "decision": "APPROVED",
+                "reviewer": "REV-TEST-01",
+                "candidate_deity": d,
+                "asset_path": p,
+                "sha256": sha,
+                "timestamp": "2026-11-20T12:00:00Z",
+            }
+            self.registry.register_record(rec, source_decision=source_dec)
+
         # Register Kali and murugan dual record
+        kali_path = "assets/gods/subramanya/Kali and murugan.jpg"
+        k_sha = compute_file_sha256(kali_path) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         self.registry.register_record(
             TrustedAssetApprovalRecord(
                 record_id="APPR-TEST-KALI-001",
-                exact_rel_path="assets/gods/subramanya/Kali and murugan.jpg",
+                exact_rel_path=kali_path,
                 canonical_deity="kali",
                 approval_status="APPROVED",
                 provenance="Test dual asset",
@@ -90,7 +103,16 @@ class TestAssetAwareSchedulingAndIdentity(unittest.TestCase):
                 review_timestamp="2026-11-20T12:00:00Z",
                 co_depicted_deities=("kali", "subramanya"),
                 allow_solo=False,
-            )
+                sha256=k_sha,
+            ),
+            source_decision={
+                "decision": "APPROVED",
+                "reviewer": "REV-TEST-01",
+                "candidate_deity": "kali",
+                "asset_path": kali_path,
+                "sha256": k_sha,
+                "timestamp": "2026-11-20T12:00:00Z",
+            },
         )
 
     def tearDown(self):

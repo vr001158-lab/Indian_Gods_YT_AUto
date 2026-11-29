@@ -107,19 +107,28 @@ class TestMasterAutomationSuite(unittest.TestCase):
             ("assets/gods/kaal_bhairav/test_kb.jpg", "kaal_bhairav"),
         ]
         for p, d in seeds:
-            reg.register_record(
-                TrustedAssetApprovalRecord(
-                    record_id=f"APPR-TEST-AUTO-{d.upper()}-001",
-                    exact_rel_path=p,
-                    canonical_deity=d,
-                    approval_status="APPROVED",
-                    provenance="Test suite seed record",
-                    aspect_ratio="9:16",
-                    content_type="image",
-                    reviewer="REV-TEST-01",
-                    review_timestamp="2026-11-20T10:00:00Z",
-                )
+            sha = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            rec = TrustedAssetApprovalRecord(
+                record_id=f"APPR-TEST-AUTO-{d.upper()}-001",
+                exact_rel_path=p,
+                canonical_deity=d,
+                approval_status="APPROVED",
+                provenance="Test suite seed record",
+                aspect_ratio="9:16",
+                content_type="image",
+                reviewer="REV-TEST-01",
+                review_timestamp="2026-11-20T10:00:00Z",
+                sha256=sha,
             )
+            source_dec = {
+                "decision": "APPROVED",
+                "reviewer": "REV-TEST-01",
+                "candidate_deity": d,
+                "asset_path": p,
+                "sha256": sha,
+                "timestamp": "2026-11-20T10:00:00Z",
+            }
+            reg.register_record(rec, source_decision=source_dec)
 
     def tearDown(self):
         from src.assets.approval_registry import get_trusted_registry

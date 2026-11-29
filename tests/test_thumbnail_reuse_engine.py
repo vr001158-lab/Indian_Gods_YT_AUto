@@ -38,27 +38,37 @@ from src.thumbnail.asset_index import reset_asset_index_cache
 
 
 def _seed_thumbnail_test_records():
-    from src.assets.approval_registry import get_trusted_registry, TrustedAssetApprovalRecord
+    from src.assets.approval_registry import get_trusted_registry, TrustedAssetApprovalRecord, compute_file_sha256
     reg = get_trusted_registry()
     seeds = [
         ("assets/gods/lord_vishnu/kurma_avatar_mandara_mountain_samudra_manthan.png", "lord_vishnu", "kurma"),
         ("assets/gods/narasimha/downloaded-file.png", "narasimha", "narasimha"),
     ]
     for p, d, av in seeds:
-        reg.register_record(
-            TrustedAssetApprovalRecord(
-                record_id=f"APPR-THUMB-TEST-{d.upper()}-{av.upper()}",
-                exact_rel_path=p,
-                canonical_deity=d,
-                avatar=av,
-                approval_status="APPROVED",
-                provenance="Thumbnail test seed record",
-                aspect_ratio="9:16",
-                content_type="image",
-                reviewer="REV-TEST-01",
-                review_timestamp="2026-11-20T10:00:00Z",
-            )
+        sha = compute_file_sha256(p) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        rec = TrustedAssetApprovalRecord(
+            record_id=f"APPR-THUMB-TEST-{d.upper()}-{av.upper()}",
+            exact_rel_path=p,
+            canonical_deity=d,
+            avatar=av,
+            approval_status="APPROVED",
+            provenance="Thumbnail test seed record",
+            aspect_ratio="9:16",
+            content_type="image",
+            reviewer="REV-TEST-01",
+            review_timestamp="2026-11-20T10:00:00Z",
+            sha256=sha,
         )
+        source_dec = {
+            "decision": "APPROVED",
+            "reviewer": "REV-TEST-01",
+            "candidate_deity": d,
+            "candidate_avatar": av,
+            "asset_path": p,
+            "sha256": sha,
+            "timestamp": "2026-11-20T10:00:00Z",
+        }
+        reg.register_record(rec, source_decision=source_dec)
     reset_asset_index_cache()
 
 

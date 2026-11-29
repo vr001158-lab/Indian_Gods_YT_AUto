@@ -20,7 +20,7 @@ class TestDeityIdentityConsistency(unittest.TestCase):
     def setUp(self):
         self.td = tempfile.TemporaryDirectory()
         self.temp_dir = Path(self.td.name)
-        from src.assets.approval_registry import get_trusted_registry, TrustedAssetApprovalRecord
+        from src.assets.approval_registry import get_trusted_registry, TrustedAssetApprovalRecord, compute_file_sha256
         reg = get_trusted_registry()
         seeds = [
             ("assets/gods/lord_vishnu/kurma_avatar_mandara_mountain_samudra_manthan.png", "lord_vishnu", "kurma"),
@@ -30,20 +30,30 @@ class TestDeityIdentityConsistency(unittest.TestCase):
             ("assets/gods/ganesha/20837852b7fe042b03cf0421442a16fa.jpg", "ganesha", "ganesha"),
         ]
         for idx, (p, d, av) in enumerate(seeds):
-            reg.register_record(
-                TrustedAssetApprovalRecord(
-                    record_id=f"APPR-SEED-{d.upper()}-{idx:03d}",
-                    exact_rel_path=p,
-                    canonical_deity=d,
-                    avatar=av,
-                    approval_status="APPROVED",
-                    provenance="Human review decision: curated deity asset",
-                    aspect_ratio="9:16",
-                    content_type="image",
-                    reviewer="REV-TEST-01",
-                    review_timestamp="2026-11-20T10:00:00Z",
-                )
+            sha = compute_file_sha256(p) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            rec = TrustedAssetApprovalRecord(
+                record_id=f"APPR-SEED-{d.upper()}-{idx:03d}",
+                exact_rel_path=p,
+                canonical_deity=d,
+                avatar=av,
+                approval_status="APPROVED",
+                provenance="Human review decision: curated deity asset",
+                aspect_ratio="9:16",
+                content_type="image",
+                reviewer="REV-TEST-01",
+                review_timestamp="2026-11-20T10:00:00Z",
+                sha256=sha,
             )
+            source_dec = {
+                "decision": "APPROVED",
+                "reviewer": "REV-TEST-01",
+                "candidate_deity": d,
+                "candidate_avatar": av,
+                "asset_path": p,
+                "sha256": sha,
+                "timestamp": "2026-11-20T10:00:00Z",
+            }
+            reg.register_record(rec, source_decision=source_dec)
 
     def tearDown(self):
         from src.assets.approval_registry import get_trusted_registry
@@ -138,20 +148,30 @@ class TestDeityIdentityConsistency(unittest.TestCase):
     def test_04_varaha_topic_with_verified_varaha_artwork_accepted(self):
         """4. Varaha topic with verified Varaha artwork -> accepted with DEITY_VERIFIED status."""
         from src.assets.approval_registry import get_trusted_registry, TrustedAssetApprovalRecord
-        get_trusted_registry().register_record(
-            TrustedAssetApprovalRecord(
-                record_id="APPR-TEST-VARAHA-001",
-                exact_rel_path="assets/gods/lord_vishnu/varaha_avatar_verified.png",
-                canonical_deity="lord_vishnu",
-                avatar="varaha",
-                approval_status="APPROVED",
-                provenance="Divine Dharshanam Daily generation workflow; visually verified",
-                aspect_ratio="9:16",
-                content_type="image",
-                reviewer="REV-TEST-01",
-                review_timestamp="2026-11-20T10:00:00Z",
-            )
+        sha = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        rec = TrustedAssetApprovalRecord(
+            record_id="APPR-TEST-VARAHA-001",
+            exact_rel_path="assets/gods/lord_vishnu/varaha_avatar_verified.png",
+            canonical_deity="lord_vishnu",
+            avatar="varaha",
+            approval_status="APPROVED",
+            provenance="Divine Dharshanam Daily generation workflow; visually verified",
+            aspect_ratio="9:16",
+            content_type="image",
+            reviewer="REV-TEST-01",
+            review_timestamp="2026-11-20T10:00:00Z",
+            sha256=sha,
         )
+        source_dec = {
+            "decision": "APPROVED",
+            "reviewer": "REV-TEST-01",
+            "candidate_deity": "lord_vishnu",
+            "candidate_avatar": "varaha",
+            "asset_path": "assets/gods/lord_vishnu/varaha_avatar_verified.png",
+            "sha256": sha,
+            "timestamp": "2026-11-20T10:00:00Z",
+        }
+        get_trusted_registry().register_record(rec, source_decision=source_dec)
 
         manifest = {
             "deities": {
@@ -718,9 +738,36 @@ class TestDeityIdentityConsistency(unittest.TestCase):
                 f"Canonical Git-tracked asset '{ram_asset}' is not hydrated on disk (sparse checkout active)"
             )
 
-        # In environments where the asset is hydrated, verify DeityAssetIndex
-        from src.thumbnail.asset_index import DeityAssetIndex
+        # In environments where the asset is hydrated, register explicit verified approval evidence
+        from src.assets.approval_registry import get_trusted_registry, TrustedAssetApprovalRecord, compute_file_sha256
+        sha = compute_file_sha256(ram_asset) or "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        get_trusted_registry().register_record(
+            TrustedAssetApprovalRecord(
+                record_id="APPR-TEST-RAM-001",
+                exact_rel_path=ram_asset,
+                canonical_deity="ram",
+                avatar="ram",
+                approval_status="APPROVED",
+                provenance="Repository collection; curated deity asset",
+                aspect_ratio="9:16",
+                content_type="image",
+                reviewer="REV-TEST-01",
+                review_timestamp="2026-11-20T10:00:00Z",
+                sha256=sha,
+            ),
+            source_decision={
+                "decision": "APPROVED",
+                "reviewer": "REV-TEST-01",
+                "candidate_deity": "ram",
+                "candidate_avatar": "ram",
+                "asset_path": ram_asset,
+                "sha256": sha,
+                "timestamp": "2026-11-20T10:00:00Z",
+            },
+        )
 
+        from src.thumbnail.asset_index import DeityAssetIndex, reset_asset_index_cache
+        reset_asset_index_cache()
         idx = DeityAssetIndex()
         norm_ram_asset = ram_asset.replace("\\", "/")
         matching_recs = [
@@ -1190,20 +1237,30 @@ class TestDeityIdentityConsistency(unittest.TestCase):
     def test_34_matching_images_used_when_videos_unavailable(self):
         """34. Matching deity images are safely selected when deity videos are unavailable."""
         from src.assets.approval_registry import get_trusted_registry, TrustedAssetApprovalRecord
-        get_trusted_registry().register_record(
-            TrustedAssetApprovalRecord(
-                record_id="APPR-TEST-SHIVA-MEDITATING-001",
-                exact_rel_path="assets/gods/lord_shiva/shiva_meditating.jpg",
-                canonical_deity="lord_shiva",
-                avatar="lord_shiva",
-                approval_status="APPROVED",
-                provenance="Repository collection; curated deity asset",
-                aspect_ratio="9:16",
-                content_type="image",
-                reviewer="REV-TEST-01",
-                review_timestamp="2026-11-20T10:00:00Z",
-            )
+        sha = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        rec = TrustedAssetApprovalRecord(
+            record_id="APPR-TEST-SHIVA-MEDITATING-001",
+            exact_rel_path="assets/gods/lord_shiva/shiva_meditating.jpg",
+            canonical_deity="lord_shiva",
+            avatar="lord_shiva",
+            approval_status="APPROVED",
+            provenance="Repository collection; curated deity asset",
+            aspect_ratio="9:16",
+            content_type="image",
+            reviewer="REV-TEST-01",
+            review_timestamp="2026-11-20T10:00:00Z",
+            sha256=sha,
         )
+        source_dec = {
+            "decision": "APPROVED",
+            "reviewer": "REV-TEST-01",
+            "candidate_deity": "lord_shiva",
+            "candidate_avatar": "lord_shiva",
+            "asset_path": "assets/gods/lord_shiva/shiva_meditating.jpg",
+            "sha256": sha,
+            "timestamp": "2026-11-20T10:00:00Z",
+        }
+        get_trusted_registry().register_record(rec, source_decision=source_dec)
 
         manifest = {
             "deities": {
