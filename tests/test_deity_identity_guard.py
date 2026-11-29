@@ -530,11 +530,9 @@ class TestDeityIdentityConsistency(unittest.TestCase):
 
     def test_15_curated_repository_deity_asset_passes_final_qa(self):
         """15. Curated repository deity asset -> receives DEITY_VERIFIED and passes final QA."""
-        # Find a genuine curated asset from assets/gods/ganesha
-        ganesha_dir = Path("assets/gods/ganesha")
-        cands = [p for p in ganesha_dir.glob("*.jpg") if "chatgpt" not in p.name.lower()]
-        self.assertTrue(len(cands) > 0, "Expected at least one curated Ganesha asset in repository")
-        selected_cand = cands[0]
+        # Use verified curated Ganesha asset seeded in setUp
+        selected_cand = Path("assets/gods/ganesha/05968ac712781773dd3823b68cdd4c23.jpg")
+        self.assertTrue(selected_cand.exists(), f"Expected curated Ganesha asset {selected_cand} to exist")
 
         decision = {
             "selected_topic": "The Legend of Chandra Curse Why Ganesha Punished the Moon",
@@ -1295,9 +1293,8 @@ class TestDeityIdentityConsistency(unittest.TestCase):
 
     def test_35_verified_source_asset_produces_rendered_scene_passing_qa(self):
         """35. Rendered scene referencing a verified, approved source asset passes QA."""
-        shiva_dir = Path("assets/gods/lord_shiva")
-        cands = [p for p in shiva_dir.glob("*.jpg") if "chatgpt" not in p.name.lower()]
-        shiva_img = str(cands[0]).replace("\\", "/") if cands else "assets/gods/lord_shiva/shiva.jpg"
+        # Use verified curated Lord Shiva asset seeded in setUp
+        shiva_img = "assets/gods/lord_shiva/121104677477427929.jpg"
 
         rendered_scene_png = self.temp_dir / "scene_1.png"
         rendered_scene_png.write_bytes(b"\x89PNG\r\n\x1a\nfake_image_content")
