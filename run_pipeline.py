@@ -134,6 +134,12 @@ def main():
             render_only=render_only,
         )
         runner.execute_pipeline()
+    except ValueError as e:
+        if "no research candidate passed production safety gates" in str(e):
+            PipelineLogger.info(f"⚠️ Safe fail-closed completion: {e}")
+            sys.exit(0)
+        PipelineLogger.error(f"Pipeline run stopped with error: {e}")
+        sys.exit(1)
     except Exception as e:
         PipelineLogger.error(f"Pipeline run stopped with error: {e}")
         sys.exit(1)

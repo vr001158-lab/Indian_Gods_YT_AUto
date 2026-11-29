@@ -54,8 +54,9 @@ class PipelineRunner:
         self.dry_run = dry_run
         self.content_type = content_type
 
-    def _execute_cmd(self, cmd: list, stage_name: str) -> str:
+    def _execute_cmd(self, cmd: list, stage_name: str, allowed_exit_codes: list[int] | None = None) -> str:
         """Executes a CLI command as a subprocess, returning stdout."""
+        allowed = [0] if allowed_exit_codes is None else allowed_exit_codes
         PipelineLogger.info(f"Running command: {' '.join(cmd)}")
         try:
             result = subprocess.run(
@@ -64,8 +65,18 @@ class PipelineRunner:
                 stderr=subprocess.PIPE,
                 text=True,
                 encoding="utf-8",
-                check=True
             )
+            if result.returncode not in allowed:
+                err_output = []
+                if result.stdout and result.stdout.strip():
+                    err_output.append(f"STDOUT:\n{result.stdout.strip()}")
+                if result.stderr and result.stderr.strip():
+                    err_output.append(f"STDERR:\n{result.stderr.strip()}")
+                combined = "\n".join(err_output) if err_output else f"Process exited with code {result.returncode}"
+                PipelineLogger.error(f"Command failed in stage {stage_name}:\n{combined}")
+                self.state.update_stage(stage_name, "FAILED")
+                self.state.save()
+                raise RuntimeError(f"Stage {stage_name} execution failed:\n{combined}")
             if result.stdout and result.stdout.strip():
                 print(result.stdout.strip())
             return result.stdout
@@ -81,9 +92,10 @@ class PipelineRunner:
             self.state.save()
             raise RuntimeError(f"Stage {stage_name} execution failed:\n{combined}")
         except Exception as e:
-            PipelineLogger.error(f"Unexpected error in stage {stage_name}: {e}")
-            self.state.update_stage(stage_name, "FAILED")
-            self.state.save()
+            if not isinstance(e, RuntimeError):
+                PipelineLogger.error(f"Unexpected error in stage {stage_name}: {e}")
+                self.state.update_stage(stage_name, "FAILED")
+                self.state.save()
             raise
 
     def _find_latest_file(self, directory: Path, pattern: str, min_mtime: float | None = None) -> Path:
@@ -136,7 +148,7 @@ class PipelineRunner:
             "--format", self.format,
             "--language", self.language_code,
         ]
-        self._execute_cmd(cmd, stage)
+        self._execute_cmd(cmd, stage, allowed_exit_codes=[0, 2])
         out_file = self._find_latest_file(Path("data/decision"), "decision_*.json", min_mtime=start_time - 2)
         decision_data = json.loads(out_file.read_text(encoding="utf-8"))
         if not decision_data.get("approved_for_generation"):
