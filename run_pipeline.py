@@ -123,6 +123,11 @@ def main():
         sys.exit(1)
 
     # ── Execute Orchestrator ──────────────────────────────────────────────────
+    publish_requested = (
+        (not render_only)
+        and (not dry_run)
+        and os.environ.get("YOUTUBE_PUBLISH", "").strip().lower() in ("true", "1", "yes")
+    )
     try:
         runner = PipelineRunner(
             state=state,
@@ -134,14 +139,25 @@ def main():
             render_only=render_only,
         )
         runner.execute_pipeline()
+        if publish_requested:
+            PipelineLogger.success("PIPELINE_OUTCOME=PUBLISHED")
+        elif render_only:
+            PipelineLogger.success("PIPELINE_OUTCOME=RENDERED_ONLY")
+        elif dry_run:
+            PipelineLogger.success("PIPELINE_OUTCOME=DRY_RUN_VALIDATED")
+        else:
+            PipelineLogger.success("PIPELINE_OUTCOME=COMPLETED_NO_PUBLISH")
     except ValueError as e:
         if "no research candidate passed production safety gates" in str(e):
-            PipelineLogger.info(f"⚠️ Safe fail-closed completion: {e}")
+            if publish_requested:
+                PipelineLogger.error(f"PIPELINE_OUTCOME=FAILED | Publishing was requested, but pipeline halted before upload: {e}")
+                sys.exit(1)
+            PipelineLogger.info(f"PIPELINE_OUTCOME=SKIPPED_FAIL_CLOSED | Safe fail-closed completion (no publish requested): {e}")
             sys.exit(0)
-        PipelineLogger.error(f"Pipeline run stopped with error: {e}")
+        PipelineLogger.error(f"PIPELINE_OUTCOME=FAILED | Pipeline run stopped with error: {e}")
         sys.exit(1)
     except Exception as e:
-        PipelineLogger.error(f"Pipeline run stopped with error: {e}")
+        PipelineLogger.error(f"PIPELINE_OUTCOME=FAILED | Pipeline run stopped with error: {e}")
         sys.exit(1)
 
 

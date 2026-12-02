@@ -193,7 +193,17 @@ def run_decision_pipeline(
             f"Controlled Exception: No validated candidates available for scheduled deity "
             f"'{scheduled_deity}' or eligible deities {eligible_deities}."
         )
-        result = select_topic(candidates_to_select)
+        # Prefer candidates whose resolved deity has approved assets in the active registry
+        from src.assets.approval_registry import get_trusted_registry
+        registry = get_trusted_registry()
+        asset_backed_pool = []
+        for c in candidates_to_select:
+            cand_hint = (c.get("deity") or "").strip().lower()
+            d_key = resolve_deity(c.get("topic", ""), deity_hint=cand_hint, default=cand_hint or "unknown").lower()
+            canon_d_key = DEITY_CANONICAL_ALIASES.get(d_key, d_key)
+            if registry.has_approved_assets_for_deity(canon_d_key) or (d_key != canon_d_key and registry.has_approved_assets_for_deity(d_key)):
+                asset_backed_pool.append(c)
+        result = select_topic(asset_backed_pool if asset_backed_pool else candidates_to_select)
 
     weekday_context["controlled_exception_applied"] = controlled_exception_applied
     weekday_context["exception_reason"] = exception_reason

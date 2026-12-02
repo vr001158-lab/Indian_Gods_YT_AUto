@@ -463,6 +463,23 @@ class TestDecisionCLI(unittest.TestCase):
             run_decision.main()
             mock_exit.assert_called_once_with(2)
 
+    def test_controlled_exception_prefers_asset_backed_deity(self):
+        """Controlled exception filters to deities with approved assets when available."""
+        from src.decision.weekday_deity import KOLKATA_TZ
+        from datetime import datetime
+        wed_dt = datetime(2026, 12, 2, 12, 0, tzinfo=KOLKATA_TZ)
+        # On Wednesday (ganesha, krishna), provide neither; provide surya (0 assets, high score)
+        # and lord_shiva (has approved assets, slightly lower score).
+        c_surya = _make_candidate("Lord Surya Chariot Mystery", overall_score=95, deity="surya")
+        c_shiva = _make_candidate("Lord Shiva Kedarnath Mystery", overall_score=80, deity="lord_shiva")
+        with patch("src.decision.weekday_deity.get_current_kolkata_datetime", return_value=wed_dt), \
+             patch("src.decision.report.get_current_kolkata_datetime", return_value=wed_dt), \
+             patch("src.assets.approval_registry.TrustedAssetApprovalRegistry.has_approved_assets_for_deity", side_effect=lambda d: d in ("ganesha", "krishna", "lord_shiva")):
+            decision = run_decision_pipeline([c_surya, c_shiva], min_score=60, save=False, language_code="te-IN")
+            self.assertTrue(decision["approved_for_generation"])
+            self.assertTrue(decision["weekday_deity_context"]["controlled_exception_applied"])
+            self.assertEqual(decision["selected_topic"], "Lord Shiva Kedarnath Mystery")
+
 
 if __name__ == "__main__":
     unittest.main()

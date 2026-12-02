@@ -306,6 +306,78 @@ class TestPipelineOrchestrator(unittest.TestCase):
                                                     self.assertEqual(state.current_stage, "UPLOAD_READY")
                                                     self.assertIn("UPLOAD_READY", state.completed_stages)
 
+    @patch.dict(os.environ, {"RENDER_ONLY": "false", "YOUTUBE_PUBLISH": "true", "YOUTUBE_PUBLISH_AUTHORIZED": "true"})
+    def test_22_publish_requested_exits_1_on_decision_fail_closed(self):
+        """When publishing is requested, fail-closed DECISION halt must exit 1."""
+        with patch.object(
+            PipelineRunner,
+            "execute_pipeline",
+            side_effect=ValueError("Stage DECISION execution failed: no research candidate passed production safety gates"),
+        ), patch("sys.argv", ["run_pipeline.py", "--language", "te-IN", "--content-type", "short", "--format", "narrated"]):
+            with self.assertRaises(SystemExit) as cm:
+                run_pipeline.main()
+            self.assertEqual(cm.exception.code, 1)
+
+    @patch.dict(os.environ, {"RENDER_ONLY": "true", "YOUTUBE_PUBLISH": "false", "YOUTUBE_PUBLISH_AUTHORIZED": "false"})
+    def test_23_render_only_exits_0_on_decision_fail_closed(self):
+        """When render-only is active (publish not requested), safe DECISION skip exits 0."""
+        with patch.object(
+            PipelineRunner,
+            "execute_pipeline",
+            side_effect=ValueError("Stage DECISION execution failed: no research candidate passed production safety gates"),
+        ), patch("sys.argv", ["run_pipeline.py", "--language", "te-IN", "--content-type", "short", "--format", "narrated", "--render-only"]):
+            with self.assertRaises(SystemExit) as cm:
+                run_pipeline.main()
+            self.assertEqual(cm.exception.code, 0)
+
+    @patch.dict(
+        os.environ,
+        {
+            "RENDER_ONLY": "false",
+            "YOUTUBE_PUBLISH": "true",
+            "YOUTUBE_PUBLISH_AUTHORIZED": "true",
+            "TOKEN_JSON": json.dumps({
+                "client_id": "cid",
+                "client_secret": "csec",
+                "refresh_token": "rtok",
+                "scopes": ["https://www.googleapis.com/auth/youtube.upload"],
+            }),
+        },
+    )
+    def test_24_uploader_http_error_reporting(self):
+        """publish_video extracts HTTP status and API reason on YouTube upload error."""
+        from types import SimpleNamespace
+        from unittest.mock import MagicMock
+        from src.publisher.uploader import publish_video, PublishError
+
+        class FakeHttpError(Exception):
+            def __init__(self):
+                super().__init__("quota exceeded")
+                self.resp = SimpleNamespace(status=403)
+                self.content = json.dumps({"error": {"errors": [{"reason": "quotaExceeded"}]}}).encode("utf-8")
+
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            vid = Path(tmp_dir) / "test.mp4"
+            vid.write_bytes(b"fake_mp4")
+            qa = {"content_type": "short", "language_code": "te-IN", "selected_topic": "Test"}
+            with patch("src.publisher.safety.verify_video_with_ffprobe"), \
+                 patch("src.publisher.quota.check_publishing_quota", return_value=(True, "ok")), \
+                 patch("youtube_uploader.upload_to_youtube", side_effect=FakeHttpError()):
+                with self.assertRaises(PublishError) as cm:
+                    publish_video(
+                        creds=MagicMock(),
+                        video_file=vid,
+                        title="Test",
+                        description="Desc",
+                        tags=["telugu"],
+                        category_id="22",
+                        thumbnail_file=None,
+                        qa=qa,
+                        output_dir=tmp_dir,
+                    )
+                self.assertIn("status=403", str(cm.exception))
+                self.assertIn("reason=quotaExceeded", str(cm.exception))
+
 
 if __name__ == "__main__":
     unittest.main()

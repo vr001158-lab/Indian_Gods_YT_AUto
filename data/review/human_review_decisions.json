@@ -1,0 +1,4034 @@
+{
+  "exported_at": "2026-11-17T18:30:23.305Z",
+  "total_decisions": 415,
+  "summary": {
+    "proposed_for_approval": 347,
+    "wrong_deity": 29,
+    "unclear_identity": 15,
+    "broken": 16,
+    "duplicate": 8
+  },
+  "warning": "REVIEW DECISIONS ONLY (PENDING HUMAN APPROVAL). Must have explicit completed approval (decision=APPROVED) with human reviewer identity to enter TrustedAssetApprovalRegistry.",
+  "decisions": {
+    "assets/gods/7Kondala_Swami/downloaded-file (1).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "0274bd844c747bc1864bcadd25c7afb1f911ecd1d319ec27e3b7bea50547e8e4"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (1).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "1024:1536",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "457e029c3720d5132ef6e8ad321dc7baa3c8ec531526fefc324ba51649161e4d"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (10).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "4aa458e026648f4be70db95233d6d319407ace994c925f006a471cd103b39a52"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (11).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3caf7966feae8b8177ea05fa9bea65a5343bde7a6d87bafba8b6d7e597a36f74"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (12).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "9e45632cde457bc0c332b4844d7f2e24870ba9913bb2cf9bfcfdf739b2655774"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (13).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ca8a1bd8c6ffdd9993dcfdec3b0d3687e00a0a5c579ac6290b196f1a6c08017a"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (14).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "1080:2340",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "d20e3168d0d84de24cc0daaf84bf48fc7a8f2370c7289c0c113c7b7651a8e949"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (15).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c4d6feeb567a4937bbf5a3ea7fb7936b06934d9d936eed5c1d0428ca2dad3d47"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (2).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "12e69918b77507dfa91b7450957369326f0afd5e4b18c4c16c64b4d502374099"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (2).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "e8c98934e96336775014358959100d91022f27c3130d5378b1f08921eccd7257"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (3).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "2ad063c2ff0797ff0ef571c6f23d0c09a86aaeafc654dc74386bcc9a79865162"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (3).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3bc5de7c79e56eafa1fe0c405ac6c45b2c0975185bba009546a7786223a0de87"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (4).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "8d30affdb33007a65aa959c582ef545eee5d1096a833f0269f94046a8386bb62"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (4).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "720:1068",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "fa23414eb5da937e98046c882d198883fff91949339fa94b2a981a12671d4371"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (5).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "e488bffc848531f0f7976e77f12a30962fdf5d786d6743586cf929df7f5b82d5"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (6).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "22ed1dbc96715c643cb03fc5fec69cdd7701dff5102f144cd8bc73acae224474"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (7).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "be27b3429429c4b74a7fa153693b6826a8c1756c384f18d6a538387dd6c022ac"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (8).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "45d9d57da87ab6bab505fc6073924f18916d0383f4e095e77f2ecd57c9509413"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file (9).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "873a9aa491dbd47fb3e4da9765a83b00f5b008191945c740d42aa14ac4a9d348"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file.jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "3278:4096",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1c10be251fd778dc5a7889470f6d9e8c25ac8405c707a17f708cfe4ac110e1f0"
+    },
+    "assets/gods/7Kondala_Swami/downloaded-file.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "7kondala_swami",
+      "candidate_avatar": null,
+      "aspect_ratio": "1024:1536",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "5d1964c23970d4c84665e1b2e4982242ac52c9e27f6d90f242ad71234daa3a20"
+    },
+    "assets/gods/ayyappa/0771d931ceb2f7d3cb320b95a2eb1fa5.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "574d651e5a5079b0199fea0d0e9bdc2bc7e40ca69ff9bb73d52e4bf7e289fd3e"
+    },
+    "assets/gods/ayyappa/08f2a2097a966269c3112d7a112634a3.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "6868a270b01920c726f29f95a390256550e64215a9ea71a122724d91e5d6c686"
+    },
+    "assets/gods/ayyappa/0c77441ebed4b0317cf193c2e23ed4eb.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "f9057ac37eb33574d0ed06645e6b98e83c245368ebdbaab2ad72e8b3fea33c79"
+    },
+    "assets/gods/ayyappa/125d17f65af7ccea38bbd4733b3f66cc.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "df2a73fc391df0bbd0375ec4dfe8f1f3201a4f895436a79fc3a56290a9573a62"
+    },
+    "assets/gods/ayyappa/13f3e3fff3798c398c9399f2bf1b1c21.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "40fd4dd9c140f4128f0c9154dd3b2b2c1fcd2c0f6b24db5a1014f38192e9d20a"
+    },
+    "assets/gods/ayyappa/1416a106341b3e5c8d8b13036a640aca.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "7f81b18ef19a120af675d49e8fdc1c854968e436d9533fa49ed88f3a1dd3541e"
+    },
+    "assets/gods/ayyappa/15342900e5098a65b69733c0af30273b.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "60af2338581b6988aaf185186c6353c3f71e55dcdc30ab2d0615cb876eacab01"
+    },
+    "assets/gods/ayyappa/18101941df1cacf5820e4ba6430b0d4d.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3a89990d3af1165879dfb7b059805590ce5062b510ef15a4c34d596bc1c7e893"
+    },
+    "assets/gods/ayyappa/1bd37f5a698bd9e6fb7e38ca85d67f31.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "8e79399a22ddd0ed1c4732f0039e6d72da5816ffe553727ea56e88bf797eb1e9"
+    },
+    "assets/gods/ayyappa/21942690bea13702575ea584b15c0580.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1bfcbc55ee9a7ccc410ef864e5d0e0048b3644e7cfb31ef5e7a7632abcae3ad9"
+    },
+    "assets/gods/ayyappa/1d787e28e10e75c9643923499700a75f.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "0031d96d1f24d0d954e0686091609d74cc98e85e29a58f4007935c89aaa37e22"
+    },
+    "assets/gods/ayyappa/240ac12c01d8a062e8230aa43af12d85.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "cd09a8ac47778d7b7da3fd39bb81641a170e8d99107e57e950004391b7d14888"
+    },
+    "assets/gods/ayyappa/385882bd03814b26445d1f8a9874c87a.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "673b8c31cded6c74cf2fba4040680941912c4ebf12cb4d0e3590308d72522652"
+    },
+    "assets/gods/ayyappa/39e0c69679597d128de8e4f34ca122c7.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "735:1100",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "924acae251a69c504e9d01ed8f11c3ef37d3b548d5f7f8a4e326f1bf55786e69"
+    },
+    "assets/gods/ayyappa/21be1942389b88fb8872e91440e5e449.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T16:57:19.614Z"
+    },
+    "assets/gods/ayyappa/4fe2baf549d81b1c63e1ef6a4ac0e142.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "418613dcb1e1ee757f1e2dcd750891d40e4a83190fb417551b5c72eac53e7768"
+    },
+    "assets/gods/ayyappa/637fd1ae777c9fa77d662a6289431a89.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "f3c807b7bc1edffded9d06ca32c6285d8add16958824e0d454a5f1274043f31d"
+    },
+    "assets/gods/ayyappa/6449450980e5714d6aca71dbd7d42f78.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "af93a5b52a9e627256b234a9440faba523bf4e690598e6a4c841192d688b0fe9"
+    },
+    "assets/gods/ayyappa/6a7e4a7f4c5bd329694f0790185909c9.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "401f78bcee4b047bd3cc79852707d71ee500b2a93f2334d6339e3687ffd21ca6"
+    },
+    "assets/gods/ayyappa/6b39debb4cb901e56bc06958e84e5e61.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "2ad879e88d6c82b0f1e918d1a2a510889229b3d27e4c80f0103eabfa674c307f"
+    },
+    "assets/gods/ayyappa/6b50e76cf125d02b55addcc265c021ac.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "39810dd65858419ce66e765302cdcba51e424f85324d0417b92053114a4edc8c"
+    },
+    "assets/gods/ayyappa/6b5428023fd22596f1f3ad4d10010d4c.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "0b2704836e54c9caa8ab8041b445580d2a4c0d040e9ba31206f5716ce0aa2c37"
+    },
+    "assets/gods/ayyappa/6e278910b512fb1b18428aadbb3a3f03.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "2fac69904d7cbf67ce3260b5d12b62f56dc3798443cd4627f482350f197bec93"
+    },
+    "assets/gods/ayyappa/823db1e9b36e51e07147ac1e73814819.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T16:57:40.034Z"
+    },
+    "assets/gods/ayyappa/7bfdc917d0c379dec7dd39350e081526.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "e788f45fe0a71b7d51a6b93548b9e8319427f6852fff3012147c32f8474397fe"
+    },
+    "assets/gods/ayyappa/7ba4740b6f276b480b711ed5c41af174.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3d5abfbeec6713a0ce1a5593ab6e16fc0a41caf29eb31a133d946cd90eed2fe0"
+    },
+    "assets/gods/ayyappa/84a7205b2883b58669cb35f05f52f33e.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "77417b21ce0fefc6ab209e641145b705824f46754b9f846773f5907ad354a9b1"
+    },
+    "assets/gods/ayyappa/8fad2ff685101095454d9befdccb2d6c.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "cdec884bb537c1636c58b9e91302f9e826abcff9d98f8d95ca76b0f0b9407c5a"
+    },
+    "assets/gods/ayyappa/af639c3cfd8378d23507eefdc1a5a2f1.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "caa63c711d28df80814640981d899be57a987cbddafec1e0d4df1b8e2f46cc35"
+    },
+    "assets/gods/ayyappa/b7b2a95955e942d882b58bd6c9095145.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "d136d0aa1f61cc2011880d27c298c4a42cf20678f56538ec68383b0b388fd18d"
+    },
+    "assets/gods/ayyappa/c113b38dd44a086e3c7480fe2899ec57.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "7412dc5fe96f1ce6f4392181655ebb79aecc1fbddf5998cc310a08dbfdfed90d"
+    },
+    "assets/gods/ayyappa/c1c24ae50bd6c177400f6d7d74b281f8.jpg": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T16:58:02.694Z"
+    },
+    "assets/gods/ayyappa/c520c3b466eeb1fbfc1d549beab18bdd.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3bbd567ee6f75980b3251a250b8f262a9884b73b07ec3e8ff8fa3db01c6c2bb8"
+    },
+    "assets/gods/ayyappa/c94e09434c6b504ef605f3488746b023.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "720:1080",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ba7bcc9e1af81e305359472b1e1f1d5948405a6443fe105e9e8160ac3e9ca3bf"
+    },
+    "assets/gods/ayyappa/ChatGPT Image May 29, 2026, 10_17_13 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "7fc5416eb37f2f2cb5343774b6c95b18d8cb8339e16d8999be5ff996557220c9"
+    },
+    "assets/gods/ayyappa/ChatGPT Image May 29, 2026, 10_17_21 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "1024:1536",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "9da65f62571a44cba7470ec7979e3e9ec555503c88a46cdaf4a2ee98ffa3960f"
+    },
+    "assets/gods/ayyappa/ChatGPT Image May 29, 2026, 10_17_24 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "1024:1536",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "d0948ac784640091dab83e8efb2f6c24c78d42cb376a3c558dcc4b6cae708596"
+    },
+    "assets/gods/ayyappa/ChatGPT Image May 29, 2026, 10_17_38 AM.png": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-11-17T16:58:32.611Z"
+    },
+    "assets/gods/ayyappa/ChatGPT Image May 29, 2026, 10_17_43 AM.png": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-11-17T16:58:34.072Z"
+    },
+    "assets/gods/ayyappa/d9b31c0cf52c29550984ef75c8979cfa.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T16:58:38.116Z"
+    },
+    "assets/gods/ayyappa/dac51c4200b19ac9da376d49d19fd7fe.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "406247abef097d407f478e34cbe7f87b1ed4f10df4bd22fa72113c8b57f3b345"
+    },
+    "assets/gods/ayyappa/db7fc4630a2d50120f75b1c176debb0c.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "736d5f71de7ae08ee799f67eace5da7133f0b189218f938d28a687df5c01d29a"
+    },
+    "assets/gods/ayyappa/downloaded-file (1).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "078468e4b1f16bac325df8c5f9087fd58df5210b6f4b3ca176a7424f60c11649"
+    },
+    "assets/gods/ayyappa/downloaded-file.jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1650199e829c1e27348a45515e415cfc215081c000aea7db87cabe0174635284"
+    },
+    "assets/gods/ayyappa/e38a92b6d6823194aba3feee62420e11.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "fba2f86ddef3f18e78420f28de9dd19fc5b458440f4a63af4df5cc40f1138cda"
+    },
+    "assets/gods/ayyappa/eadde66eac37ab939a3e57beb837e3a2.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1015d83af19b584ecc5dc9e3edbda957fdb8e46664254585a955df96c60c0b95"
+    },
+    "assets/gods/ayyappa/ed0ca064e194a297a44afcf7a36c1b4c.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "46740856c19b1a0ba0cc4bc29417a0efb1a8bccd6aba94e3bff064c62258bae4"
+    },
+    "assets/gods/ayyappa/fce2d4e221c91c08f5c5746fe54253f0.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "362f856e7190993d448b018e39caad3b345ed77530dec0eb35a3c19d0f9a3a25"
+    },
+    "assets/gods/ayyappa/f02f950a73dedba8008385b73ea86192.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "0d4c78f1b41fe8fe939c7b0bcbf038b8e8c7b32c77e8ae2d7cc3b6823bbe673b"
+    },
+    "assets/gods/ganesha/05968ac712781773dd3823b68cdd4c23.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "Visually verified solo ganesha: Lord Ganesha seated in floral and diya shrine",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ea6c796a37217fc77db7bd7dd98100931494713e7678d29f6c5a88ff53357355"
+    },
+    "assets/gods/ganesha/0f8a0b018493cd68cc55168ee1764e14.jpg": {
+      "decision": "PROPOSED_FOR_APPROVAL",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T16:59:58.047Z"
+    },
+    "assets/gods/ganesha/14cb53a3c9864383051e9ab0df445898.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "Visually verified solo ganesha: Lord Ganesha on ornate golden chariot",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "cb47156c57a7c89df9193ea002dc4d0a84ef0dea9bf710f9ab6fb4e7c04f87d6"
+    },
+    "assets/gods/ganesha/14eb6d5095e20b4a1a94f1921add87c6.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "Visually verified solo ganesha: Bronze Lord Ganesha murti on red rose petals",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "6add31067e331bfe3b968cbc870517f875ec74a75836a6c31cbcf8382b4a85fd"
+    },
+    "assets/gods/ganesha/1ea38a9cd60f5347830259ae3a9fe2b1.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "307f2b2b15a03eb79e055d0bc08edde83b3bac55ad08769de52c86443b485f23"
+    },
+    "assets/gods/ganesha/20837852b7fe042b03cf0421442a16fa.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "129df8d5571729c0ee384ead1bf848f6c50d4e6f1095a3b4676eb29ab06553d6"
+    },
+    "assets/gods/ganesha/231b65aa681bc7e962c7fa876c7f234f.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "50d99276b1b7843499882c3aa3df046a2f500efcb42b181633410827ed6c8b69"
+    },
+    "assets/gods/ganesha/2356068ab0cc57bcc8f78b50a25e9978.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "2e9082650033e15e6a8b7c0489bb1e284a8f9c346b70aac6a07aedbb7977d348"
+    },
+    "assets/gods/ganesha/246df699fae74966d0c8e78ddb9f1996.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "2cc963d2df3cd3bb2b74aca2c22e982d5a0751e5c453515ce74490469fc3b964"
+    },
+    "assets/gods/ganesha/2f4aec8dbea2534d542da212969924a3.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "9fb3197cb60fc9defb5a1d3a724a397729da24d7a22c57115c3d0c62af1c3b19"
+    },
+    "assets/gods/ganesha/30dcc70a4727940c6849258b3e1dbe40.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a22b69ea6362a043fee03c7c163398728fbb61f3a135a34bf6a3b7fc87117adb"
+    },
+    "assets/gods/ganesha/327fa8d40bf8dff34ac24e67e65614e6.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "e0b1d3c3d994e24ea44cdab5777c9c15c4fc602a18e2c85eb57f10f84a1f9f72"
+    },
+    "assets/gods/ganesha/37693ed707547ea1c08aa23d2b7bdf71.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "735:1105",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "11822d7e1ee1e74c0e0e42e48991353b051e41d60eb01f3494d8ebbf52573cb4"
+    },
+    "assets/gods/ganesha/37cdbca111a88f47bea7b04de7f9a3d2.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "8dae0ee530d9335c90f838e1c11796fab7b5f8fb80ee4cee09e7148e49356fba"
+    },
+    "assets/gods/ganesha/4e867afbf22b66a9d4d766783f793d9f.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "f2174df03212ebb920a08d5c19047f1b8b02a296d65e40789a40b720ab1b3882"
+    },
+    "assets/gods/ganesha/50295d1b0e56b4c0a63bfe7447a23173.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "84fe10a537e8fecd35cebdb88c6eb1fe03aaf7a747c784b4550d9aa6ea9ba002"
+    },
+    "assets/gods/ganesha/573052dea4998566766f4916bb1f4ef4.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "90eb6753664754caaa42f3c157f2c23cb709e39558da44bda9b342a124df3397"
+    },
+    "assets/gods/ganesha/61cc58b8f79beb12f1f470498cb5bc64.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c9ee93c71101c54479cc648b3a6df238bee00d6bcfb95fc3d6951b945671ea8b"
+    },
+    "assets/gods/ganesha/68d484fa7f5c87548d34873a63ade733.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1:1",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "f2cd4b34be96bb559c0e20deffdc9a46acd2a6c65f2646e013c6550c540aeba8"
+    },
+    "assets/gods/ganesha/6b092b394726cb1817bce38858e64f22.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "850ffb99bd8d72abb6e3f30485c5901d71529e7c4a6a9e12db569510a91615b9"
+    },
+    "assets/gods/ganesha/6d9578a891210354d230cae4aa8c0319.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "5adacfc99261ae20b1a884f62f4f0399979402a6b66b437010ec0bfcc8dc9f3c"
+    },
+    "assets/gods/ganesha/716fdce862b2d7b48e6d9e2291ba87aa.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "85e40a30502de3fa8046f4cd7b7d5cfeafddfd107316417bdd6b0b78de05cf77"
+    },
+    "assets/gods/ganesha/75745f0f7945b38b219c9c286e75ebe1.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "80a7d93ee93c438996757c2df7e4927ff295101699e9f05215e02088e1e4d917"
+    },
+    "assets/gods/ganesha/7e3080cafdcae2a9238876d5dbfa13cd.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "cacbdddd76127b386524b5d12d44e6a24ac921d1b917cb8718ecd0e31764ee14"
+    },
+    "assets/gods/ganesha/8021ee56f6efea5bbebe1e1aa72edc01.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "063876f956504497e095cec1141d890ba2b4f3b9d8a850539cfda1414803d7e8"
+    },
+    "assets/gods/ganesha/802779a7f1d25b378b6823f5cb9a6c8a.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "9125c515ea4ab676327cee29b885a7c9f9d8c7ca117eb1b1eb38a4a2e6f6e238"
+    },
+    "assets/gods/ganesha/81797d9f62f9e129be9e79e120da55aa.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1074",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "6370ada46b6632723351ca65b3d80f98e31e1bcc6469b02aa8ec3465358497bc"
+    },
+    "assets/gods/ganesha/81826c2efec409061a1958944432534d.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "9f1dac81f08a2eb492d03cd4b39524c81ed76511c5f75a5feb6747d89e03eec7"
+    },
+    "assets/gods/ganesha/8716aa4be1ba853cb4b91266a03af783.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "7586e3c5099eb96425496fc75bdc8bffb45d81a0d6489b6c0d0b29a2ee62b2c3"
+    },
+    "assets/gods/ganesha/89ed3e9da77efa9bfb44e9b29fcb5cdc.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "7e2a7f514aefb1785dbd01df42349c284fab6a2622a336da1feecd94025172ce"
+    },
+    "assets/gods/ganesha/99b6bf121c13b2c5ee57be7f6a43547b.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ba7374760d1dfa3aac806a2df4aa8fdb9ee4c763486d6ad179f534b1fd5e5013"
+    },
+    "assets/gods/ganesha/9db34dedd752c74091300d8f4207719d.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "679548532fead90234c73d3a0381868a7c267486cb9c893515900a208c5a3db2"
+    },
+    "assets/gods/ganesha/9ed048dde3df7299791bb0aaab68e831.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "115ab262e496f88bac05ecda482de86dddf5139a45992699b1e800bd2355e1b7"
+    },
+    "assets/gods/ganesha/a1127bafb0f3bc8d8ed47f27a8b89640.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "8d58ea487db5fe32309f182858d9812dd67c19b8f6b29504642fe20b6ffb3ab8"
+    },
+    "assets/gods/ganesha/a4f2b63c4acd1165c212620c92f87490.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:916",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ef7117bacbd3511569f30345376a9f2369d6c5651c1ec00db2378d4a9db87c33"
+    },
+    "assets/gods/ganesha/a73ec9c3866990a89bdb9e2b89301c70.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "31993aa2d3ebb70b8d77558c8d25e54b67cf09273a39ba87cca713a345da045b"
+    },
+    "assets/gods/ganesha/a9418389d79366eab6bb5bc757a5515b.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1d027c9bcc967d4a6fcb02a91c0e2ccf291599ade6659bff8524c710b0e561f4"
+    },
+    "assets/gods/ganesha/adb18cf00e1c5fa523528f313a87df40.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "eeb30792d58bb8d765ee8cc4fb893a05e0d7dacb9afb00248653b1587904e16b"
+    },
+    "assets/gods/ganesha/b39f163a196a481fe872348b43edba41.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "6e5a141e814684fd3040c0a7fa395e0618259aeeb8469c2133048852d4d4759d"
+    },
+    "assets/gods/ganesha/b3a4c370c60793ddc0e3add06dcaf020.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3755f1f8eb0b927a95e9f929fde02b900835c0ce6d9fd33dc4d0e7a97161efc2"
+    },
+    "assets/gods/ganesha/b64a7539e5cdf15ed5af3c09b9371be4.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c29a7aaf7e9ca5289cbc1c398d24753169a12e58ff375749fb31423d6a2f82a8"
+    },
+    "assets/gods/ganesha/baeeed55a6339746a1903cb10bde441a.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "720:1080",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "cefcd0dbb5f41a9b539d90700d37bbb63f25e89dfc7976949a76c992f84a3d74"
+    },
+    "assets/gods/ganesha/bb46fa309fd7dc1d94b66eede3ac41bd.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "652c0040fd6792abc5f924c01861b5c0a96f77798e7fafd7920efe382b5f0e85"
+    },
+    "assets/gods/ganesha/bde4e4440be4cb70828901d29f8638d4.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1094",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c06bd75b261f7fe02b66dd9302ce5d5844e3e7e7779fda4cb6ddfe5296307210"
+    },
+    "assets/gods/ganesha/c551d337d55c4bf76da7d7e266b55110.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3cf06c829ee7c7a5a27c970e3196d404d935a2c4ae7088fb53d9fae71c33633c"
+    },
+    "assets/gods/ganesha/c634f45f8fcc5b7dbffe8c2ae22073fb.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "aeb3b2e6fa8f5a315d17ac9a431f8a6908be4d13f7293df151580ae2e72c8d59"
+    },
+    "assets/gods/ganesha/ChatGPT Image May 29, 2026, 10_31_51 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1123:1400",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "5835c1eeb295583c5fe2e1993aa8ee0473a17384ace252fd1ae00129133739f3"
+    },
+    "assets/gods/ganesha/ChatGPT Image May 29, 2026, 10_31_57 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "6f77a734eb8fb60bf1df2da18dac9ddb4b0bca1246d2bcd756ceb7a9bef10443"
+    },
+    "assets/gods/ganesha/ChatGPT Image May 29, 2026, 10_32_03 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1eb6254a5aab7a68941a78d9c6cf4c0dc269b68562fc542c7e0740013fda3c0e"
+    },
+    "assets/gods/ganesha/ChatGPT Image May 29, 2026, 10_32_10 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "83eb4a2383c0f64f4211aae9809a203f695190d41d168eef7bd31da098e8629b"
+    },
+    "assets/gods/ganesha/ChatGPT Image May 29, 2026, 10_32_17 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1eb6254a5aab7a68941a78d9c6cf4c0dc269b68562fc542c7e0740013fda3c0e"
+    },
+    "assets/gods/ganesha/ChatGPT Image May 29, 2026, 10_32_20 AM.png": {
+      "decision": "DUPLICATE",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-11-17T18:21:22.362Z"
+    },
+    "assets/gods/ganesha/ChatGPT Image May 29, 2026, 10_32_43 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "524a2c877845d09c86ce9a94e4b0135aa727f20b43863440996030acadac2a8b"
+    },
+    "assets/gods/ganesha/d86925a5e3ff2389abfcf77dd40890bc.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "0548e45421b0019495ed66e1e17e4d6619725e9c575d775f76be775265d9c29b"
+    },
+    "assets/gods/ganesha/dfc1fbafe03183de863c8cb0057626db.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ce85fc83acebc6dd697f071bc04de69f2e05b0edad9c4ffbcca0a7493ee25cf7"
+    },
+    "assets/gods/ganesha/e5e47b0ac8e44e2f16cb87969b99ddf5.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "83b21540f1d2f759ba38b5d7c390f3889f029ef15ac6d21c6f9bac6685e6f967"
+    },
+    "assets/gods/ganesha/e8863962070badd99a361246c6ee6207.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "b41df23bff42043f6e6a13828a094799a54f22920e70781d77846c121a37fd58"
+    },
+    "assets/gods/ganesha/f5d4f423efa476e0f84293488bc52138.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ganesha",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "7cbf6783cb5dc4dac17b98fec6b04758d914f65700cdd8111fc817185099f82c"
+    },
+    "assets/gods/hanuman/01ad7740cff3eb6dc2423c8e01babae5.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "242809a0437e0fd91b36c2b1f95b97168e152ad109fb5f5de83ad7614e14ad3c"
+    },
+    "assets/gods/hanuman/01f953949c13513f20ec261d615b1e90.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "Visually verified solo hanuman: Lord Hanuman with golden gada and Rama-Sita locket",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "4defe9658250714ff499f5d16a6932977aab9925acf7c5f2d590dd757a6fa405"
+    },
+    "assets/gods/hanuman/0363a6d25deec9f5fe63821f511a509b.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "Visually verified solo hanuman: Sindoor Lord Hanuman murti with marigold garland and diyas",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "9b579e91acbf34c86ee22c239c21c58af38d33da6d8628b4f3e7099f11496501"
+    },
+    "assets/gods/hanuman/09bbe9d7dfc32cfbd57196ec9c380dee.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "Visually verified solo hanuman: Bal Hanuman seated with golden gada before temple",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c5686c209a4c4e257f1bb070dff4ed9c78faed68b44648feac9d511acc4ec629"
+    },
+    "assets/gods/hanuman/0a5e9d695eff0c6aaa0cb236cf4dd7d0.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "0a417f92963000660075c29536294d5587bb98e225bdabf3659c211c3ed5204d"
+    },
+    "assets/gods/hanuman/10645818f1133af6f18a4f8bedcdbf25.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "d475c59ce5b54bc612bd6a4e74aceebd523214bc80cafb8990f797f965476201"
+    },
+    "assets/gods/hanuman/11332479431387f3e0bda0a2ec27235c.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "d30e18cc0718ee8fe46091b8e40171b5c62ad6d4ff1d87f14ab331f770fe2a6f"
+    },
+    "assets/gods/hanuman/16f190b2b3f59fd04efb707b36771542.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "72b2e75ae09f59010225690bd0f6328a2baca79d5d8c93cb57629f69c9f6489c"
+    },
+    "assets/gods/hanuman/19590180550098c575d64d8067d0c5fb.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "76d22913883390a19b5fa6e711d601c29f73d8afb7e61a303149afcbacc9dee2"
+    },
+    "assets/gods/hanuman/1c8272bac9adc31b2a4a443189635fcc.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ca0ec74228932b1919b9b7408a7606a5316cc41f1f5ab29f2b36a9e6c289207d"
+    },
+    "assets/gods/hanuman/20c44fc7296fcbd0ebaaee6c904bbe2c.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "2af137231df4c2aa440fecbd3ee92eeea493d445fe25eb49d47189d623815a75"
+    },
+    "assets/gods/hanuman/231125417729a87d7b7d63c5f3a87454.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "6103e37ebbe478515541c881fde2827dbe8139d5e510d1c3afb0dca2a8bb8c52"
+    },
+    "assets/gods/hanuman/2ab541c499d0cbf4a544562cd7a320ae.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "861cb15a681c7ec1b746d7ddc395b4464a0d94018f14b9e020ef24cb92cb01d4"
+    },
+    "assets/gods/hanuman/31b8a4f5ccb6bb25fd1670d30c43cf24.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "08dbe71f2464b70c4fa010da18fcab441d06d0b30f2c6d6f3138284010b08682"
+    },
+    "assets/gods/hanuman/30e1474e2ff2f236e25c9544aa01a914.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:22:16.662Z"
+    },
+    "assets/gods/hanuman/31e1c386152c9f9f831cb5b20fbb555f.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "8ce07e3daed15832805e1b8eebd3264739ee3ff47e888386325296e7ebf8bf9e"
+    },
+    "assets/gods/hanuman/37d83890a759edde310c30159689462f.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "7ab2e5409b586ef58089e19f9fc6fb7551a62bf88d030e0167cd574d15282d5d"
+    },
+    "assets/gods/hanuman/3a07f0fc17415de40dd122a159bbb0d5.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ab2bd7cf9cec27fc35fd1b25523e7d442b281f5a463fe6c4d10950aa52b1702e"
+    },
+    "assets/gods/hanuman/443368f63aa9cfc11f75a582f13fb1b9.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:22:13.690Z"
+    },
+    "assets/gods/hanuman/472a1ca420610f50956db7208861f765.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "4708fcfffa174545843b4985a80c49a5fd5c1c52427d4465f556756bcaa914b2"
+    },
+    "assets/gods/hanuman/48ec830a4cea94e69f360f00c40907c3.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ddd8cc32c2e0b756f8c546b24d49e55a2464cf1684a70aa5e99ee1ba7d3c37a6"
+    },
+    "assets/gods/hanuman/4b7783b47381c0d44ce9291fdfbd473a.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ee7a44f9365215306b711013994674f6d03978e0ceb07b15e12b587cfb10de97"
+    },
+    "assets/gods/hanuman/51a18ca2b963b4daf795f53ec52c2e0d.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1f498d616055ed27fff470606ddc6ba78462db0349070e5a091abece5ccbc60c"
+    },
+    "assets/gods/hanuman/64f552bced12e72c6a05de83a3772ecb.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "0a9547c27d1b8e5a5b5c29a9fdecfc62dcfa12356f9be945bbb5edf3fab5c9cc"
+    },
+    "assets/gods/hanuman/728fad2269a6df78c61f635e960cb70b.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a952900bc7a07fa842f40703a2088ddd17d9824fdee81d875b0ce561220173f5"
+    },
+    "assets/gods/hanuman/792578b9fd792f6136e988d5edd56a57.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a551a021e119a4c7d447c813ba55e935cd78ae66ccda40eafd12909c0145e498"
+    },
+    "assets/gods/hanuman/8753a1d3c1bdc020fb8c3207dbbefc56.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "581406e19fff8a628a85e5cfcb6496e87fd81555e2f230702c8605a526808811"
+    },
+    "assets/gods/hanuman/7fc63f307a4490805276081dc14a38ce.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "0c08725e1ce8d40b97254ac4666a720d8dfde37ae2911f41edd16bfa98750007"
+    },
+    "assets/gods/hanuman/91ea029f641d263362ce9cdc73c38e75.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "fa93c85db213f7381082d3c8292cc77acfafaed3f637eff3152adfee46947a2d"
+    },
+    "assets/gods/hanuman/9b86a77bc9f7c89e2fe999fe231ddebc.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ea265454b3da97df6183f60e4494fb63f20d667a6a0a6e86bda88d6e72260d08"
+    },
+    "assets/gods/hanuman/ad6ab60a3db6b3f1f8dedf9d5b67cc20.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:22:34.385Z"
+    },
+    "assets/gods/hanuman/b4c3001ee4a71ea2e3d82f5581690508.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "6cc0b81911ea923ac0417228d25384a27ad7c34b35d3bf1ee6c14ad25ebf30cc"
+    },
+    "assets/gods/hanuman/bc376bbff4af5bd022a4900ca878a809.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "b631ff18f16575ea7d72f051af69e8782be5be44e44d35cce794a14dc845a1a1"
+    },
+    "assets/gods/hanuman/be21ace19bfd1a03b173fe2fabba8446.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "68ed6f2b4cfce3d2f50d1442fc5dbedf7820c9c55095bc7664b5c9abbbbf3c35"
+    },
+    "assets/gods/hanuman/c1d124882ee740ac055fb32be7fc9653.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "cbae02915158ed724276828a1908d42331efba338465cae9b12954fab24c004b"
+    },
+    "assets/gods/hanuman/ChatGPT Image May 29, 2026, 10_45_37 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "8b3833b2c9f46170353abab6b247c115a2b2e2950bd416f8dd24f01451a11550"
+    },
+    "assets/gods/hanuman/ChatGPT Image May 29, 2026, 10_46_28 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3ad2b74ce813ed9d6143e25d0adc8a976561dc128041f53086a0e5b621d62182"
+    },
+    "assets/gods/hanuman/ChatGPT Image May 29, 2026, 10_47_52 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3e133076e01f775ced0f6d84d22dd244af81ab6c3a3e8c21873a106c49f933a5"
+    },
+    "assets/gods/hanuman/ChatGPT Image May 29, 2026, 10_48_06 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "2219b19c37d4c6db27f38a4ad61f60eac425e04d459f43e332578b1baa50cb8c"
+    },
+    "assets/gods/hanuman/ChatGPT Image May 29, 2026, 10_47_59 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "20203d09a92f8545ccc8bdc352d4bf9fcbed8e53f61854425d2ed8938e0a804a"
+    },
+    "assets/gods/hanuman/d8b4fe2025b95996e9f8c80bf54a8938.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "eba631a0a22cc8f55513428b7604a1834517314b92377a45f6e36c8e4b13420c"
+    },
+    "assets/gods/hanuman/download (1).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3695fec545a1aa05dfa4d154498bc24c9c2a7dd6471c9f93bfa9e2ab85199dd1"
+    },
+    "assets/gods/hanuman/download (2).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c416b2a3f20fa2f524f9e7886ee6cabb0e2f677c08230c3a3cda56a4508b110b"
+    },
+    "assets/gods/hanuman/download (3).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "925d86c26f8d5f3f7086c077cc630952a75d6d843d0a13e0458694a6d57057d8"
+    },
+    "assets/gods/hanuman/download (4).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "471d752ecc50d95892beb09a8cf68cd96c852939344ffa2e942a997ea7f28959"
+    },
+    "assets/gods/hanuman/download (5).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "d33ce4963124a95620eaa0e8fe03e3c5f98fea5fd9c90c89079f5fde0fdd318c"
+    },
+    "assets/gods/hanuman/download (6).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1ad9b9bf84f06f33476bf764c5ab4d5abbd2fa6433ff35b88379eac7f5ffd7c0"
+    },
+    "assets/gods/hanuman/e0a72568e234b9688cef07589ad39afb.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "cdf2b77cd2b0886c55bda2100bd75ce188e719089e02b7535b44aa0d0a187aa2"
+    },
+    "assets/gods/hanuman/e33d2f38574a55d6a8bfc8f340df925a.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "98937fb6c63a52b7fe23e9e368baeeb70e5b29efbffbf31c6b44bd91b99920f2"
+    },
+    "assets/gods/hanuman/e4e8934ff7877716206f91494d5c784b.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "85b29c27116164c4247eec86cbbc6ac085f65b1b7a1ee098e79ebbd1bff84a3e"
+    },
+    "assets/gods/hanuman/e7370327b6ae8e5f977d0f9e0003d81f.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ae891a664ab620185e30865b041b61675689bf53836e39e139a2b54ea9ec855a"
+    },
+    "assets/gods/hanuman/f285bd51c829ba570d3238a89ca46da3.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:22:58.907Z"
+    },
+    "assets/gods/hanuman/f63d6f267d9558f0fe8b987d620a8b0e.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "23b626a195169a51236c8342f092a0e8ba920184f8dd3e74bf7df999904f15d3"
+    },
+    "assets/gods/hanuman/f884186184edcc0b2f1fe9e81fd97281.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "6135ce63d89f4dbd3c654bc4dcdd0222b83af7661591d357c28949ba7e96935b"
+    },
+    "assets/gods/hanuman/hanuman.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c335c308243be2ab29ce6131e36f1df1b58739afdc0dc7d5841537cc6b0ea632"
+    },
+    "assets/gods/hanuman/hanuman3.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:23:03.432Z"
+    },
+    "assets/gods/hanuman/RAM RAM JI JAI SHREE RAM JAI BAJRANG.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "ram",
+      "candidate_avatar": "ram",
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:23:12.105Z"
+    },
+    "assets/gods/krishna/00f2bc95305c00a36aeeb8c74a422201.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "Visually verified solo krishna: Lord Krishna playing flute before full moon",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "6a24d04f14bd5565b2cc61e49a47d238591220461293958fc09bb7158eae6e2a"
+    },
+    "assets/gods/krishna/0559cd20a831f85e930d90416cf672b7.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "Visually verified solo krishna: Lord Krishna with white calf and peacock feather",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "b87fa2b21daf3d0f90bc2cb93b318a829f23288cbeaf6f3d2583ef1e68174938"
+    },
+    "assets/gods/krishna/11432de81c817c233d5eeb20b75efa3e.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "dd748ea4674d3d2998012e11136b90afd96a35983d7fa2d22422585eef609d62"
+    },
+    "assets/gods/krishna/296d8e30ef456ded7c54ff92ee0a2737.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c4f6ef5674a7e2d590676b8744fead56778c27aed9b6fa454c0f27423c6530a4"
+    },
+    "assets/gods/krishna/387b33299efeb98cb39193685d98d414.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "Visually verified solo krishna: Lord Krishna playing flute by Yamuna river at sunset",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "dfca78c279eaa80b186f41cea8d8838450058670a76e7b33f58c01ca2039be4f"
+    },
+    "assets/gods/krishna/56f5f073614b6c8b0278b3ca11ee698e.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "02400fd7c1f4a75798e3d584e68a97b8713ed136a6f1d293484707dc117494e2"
+    },
+    "assets/gods/krishna/5a25e8a5e1eaba3dd654483ed4a709ae.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3045484be733dbbc49d12a01663366801870efa71462f5cb84ccf388211b4e76"
+    },
+    "assets/gods/krishna/5d69c2bb1bb66c8b6461ee80821f6e6b.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:911",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "571a89774d374579fad99236e86034710edbe2868bca4f19488338f89ce53a48"
+    },
+    "assets/gods/krishna/65762b40b1db5fdca1acb2800ccbae64.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "17631d53f95f4d0fe458639aadeee3ea99e14cce8b6be51a3a2fb185c6ff7114"
+    },
+    "assets/gods/krishna/6baf2f77f31a3fbb0e0d32ee52c62a39.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "04508a21f0f071f2684e776ea2bc83e6f10e0f6a022fb833ec38411e75392319"
+    },
+    "assets/gods/krishna/8277efe8e635ea99191d81c5d673e39b.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "4eed2180184c816a0d757e75e582e0f13ffbb230674251bc6811a253df1c3f26"
+    },
+    "assets/gods/krishna/a6e700d7d95c39ff047505e7f9bf4146.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "735:1105",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ffd26117d64582f5cdc190ad705c25e93bd1c807e637159111ec6765f54a75de"
+    },
+    "assets/gods/krishna/b667f86199252155bf9c664375da13f2.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a1b24ba407fea389184a9992707afc9e01b7de05d4df072346f1b6bdf10615bc"
+    },
+    "assets/gods/krishna/c6bc3ed392bfd86935063edbba0c6aa0.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1e4e654325527d2abad114d81546c9330040e2ef9c24e237a6de2109dcdc8c13"
+    },
+    "assets/gods/krishna/ceeb93141fce7eae4c102d91072312ea.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "7da88f7065998b4c291c5277d04ce90fccc9e562f2008797c96bed916604882b"
+    },
+    "assets/gods/krishna/ChatGPT Image May 29, 2026, 10_56_54 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "1126:1397",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "e4844c9bf3e99ce068a782c46418044f6d42e19e3e28e00a4e2b7547d325d265"
+    },
+    "assets/gods/krishna/ChatGPT Image May 29, 2026, 10_56_59 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "fd42fc1015bde1959ca75c50277a1dd44cc38f8e49c8c661a8577cfb64d1d38a"
+    },
+    "assets/gods/krishna/ChatGPT Image May 29, 2026, 10_57_02 AM.png": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-11-17T18:23:49.387Z"
+    },
+    "assets/gods/krishna/ChatGPT Image May 29, 2026, 10_57_05 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "14bcf3b82a3c65e0d7cfa24170df0db293b0ef8adc2bbbcb2ba24cf5b27a0b40"
+    },
+    "assets/gods/krishna/ChatGPT Image May 29, 2026, 10_57_08 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "7416cac9a99754db983dc9ec0da37a70b8344275389b3bd88aa2cbe29050ed4b"
+    },
+    "assets/gods/krishna/d2a2d37955474b51e5be3479d6cff624.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "220d2883dc16453b6bf6801b6751e187e45c7f9baa742207c341c13e20acca49"
+    },
+    "assets/gods/krishna/d501e57a45aab22196b4d95506a94a97.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "f52bec4a9f71968a6a695562dfc9bf2fa85efb1a538d3f873fe90644b22ce133"
+    },
+    "assets/gods/krishna/dda6f9b73c5a4e8026c35205c08eb000.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1794e1f7d2a5e62a34b2191ba57ae01385dda3c7add2b1e6ef137feb52ba115c"
+    },
+    "assets/gods/krishna/dee396a9db6c28ec847097f260c15877.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "40feef32236cc9522fab2457773a468edf831d7d2ac006f9ddbb91d16854b4fd"
+    },
+    "assets/gods/krishna/ec2204516a5af43c90ac7da31c15eb98.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "8f70ce8dc778f891d0f542dffa1a790faf6c847ab0d1a1d319e9e8529ec92980"
+    },
+    "assets/gods/krishna/edc949372392304ac5d54e1fcb05f623.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "781bfa4b9f4f56dc4a70712b16e2c285c91d94394cd403b324f6766bceeb9220"
+    },
+    "assets/gods/krishna/f4f06e2e49ea63a8d24e3fd51620995f.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "dca0751cf63a9094e13818c375729ed3357a4d2f6ef77207d4b0ff30a645c18b"
+    },
+    "assets/gods/krishna/f5bfb1b9a88a537ffe0d7aebda13ffdd.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "krishna",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "337fff87a068c1c7faa1986ea724acd16064d407b2cc10fb4e5d5657d47b77ba"
+    },
+    "assets/gods/lakshmi_devi/ChatGPT Image May 29, 2026, 11_05_34 AM.png": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "lakshmi_devi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-11-17T18:24:13.217Z"
+    },
+    "assets/gods/lakshmi_devi/ChatGPT Image May 29, 2026, 11_06_18 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lakshmi_devi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1123:1400",
+      "notes": "Visually verified solo lakshmi_devi: Goddess Mahalakshmi seated on pink lotus showering gold coins",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "0ee0724792173b731710e658a2cdd0f375b693fdf531d5fcec31be1abc418361"
+    },
+    "assets/gods/lakshmi_devi/ChatGPT Image May 29, 2026, 11_06_21 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lakshmi_devi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "Visually verified solo lakshmi_devi: Goddess Mahalakshmi blessing devotee family",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "4b0aa02e9fc5669571d4e71e32d4086808d3fd0622011e79f6acdf05ec3a3a2c"
+    },
+    "assets/gods/lakshmi_devi/ChatGPT Image May 29, 2026, 11_07_04 AM.png": {
+      "decision": "DUPLICATE",
+      "candidate_deity": "lakshmi_devi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-11-17T18:24:07.628Z"
+    },
+    "assets/gods/lakshmi_devi/ChatGPT Image May 29, 2026, 11_11_15 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lakshmi_devi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "Visually verified solo lakshmi_devi: Goddess Mahalakshmi shrine worshipped with diyas",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "9396e287b24b68274381aa4e71736003fafea16514858f97ff9166489aa2222d"
+    },
+    "assets/gods/lakshmi_devi/ChatGPT Image May 29, 2026, 11_28_51 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lakshmi_devi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ddc6eee0157745db330ccfeef1ce0f9e0c14d8b810d051f83f0ac32ee1f17cb0"
+    },
+    "assets/gods/lakshmi_devi/ChatGPT Image May 29, 2026, 11_28_57 AM.png": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "lakshmi_devi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-11-17T18:24:18.669Z"
+    },
+    "assets/gods/lakshmi_devi/ChatGPT Image May 29, 2026, 11_29_02 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lakshmi_devi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "b2663aed0b1ec292bc7d9f022f9b3b4e5e684f5ec93cafc99f923c66e75aadd9"
+    },
+    "assets/gods/lakshmi_devi/ChatGPT Image May 29, 2026, 11_29_05 AM.png": {
+      "decision": "DUPLICATE",
+      "candidate_deity": "lakshmi_devi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-11-17T18:24:21.689Z"
+    },
+    "assets/gods/lakshmi_devi/ChatGPT Image May 29, 2026, 11_29_11 AM (1).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lakshmi_devi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1195:1316",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "fb2d08fba7d16086649419990710490429354c7cdc6b77715eebe54c449ffcbc"
+    },
+    "assets/gods/lakshmi_devi/ChatGPT Image May 29, 2026, 11_29_12 AM (2).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lakshmi_devi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1634b1173abe0e44120adc75a79edb8d88f5cf05d3b71382e950af59f4be071d"
+    },
+    "assets/gods/lakshmi_devi/ChatGPT Image May 29, 2026, 11_30_56 AM.png": {
+      "decision": "DUPLICATE",
+      "candidate_deity": "lakshmi_devi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1197:1314",
+      "notes": "",
+      "timestamp": "2026-11-17T18:24:30.309Z"
+    },
+    "assets/gods/lord_shiva/#shravan #mahadev #shiva #mahakal.jpg": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:24:31.298Z"
+    },
+    "assets/gods/lord_shiva/121104677477427929.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "bf9aeca35605e45e21689432806dab6f2ee6d94d379657203611be482078010a"
+    },
+    "assets/gods/lord_shiva/17662623534211056.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "Visually verified solo lord_shiva: Lord Shiva portrait with sacred tripundra and red tilak",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "551101a976b0c0aeb1e14b2b0a260d5d5778e7c5d5bdfd6a8a5a51fba90152c5"
+    },
+    "assets/gods/lord_shiva/181199585004244858.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "Visually verified solo lord_shiva: Shiva Lingam with Nandi and floating lotuses under full moon",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "0d508db4c91de4a55d06ce7bea4e867f224465543e567fd1c14c26e58b277b27"
+    },
+    "assets/gods/lord_shiva/20618110790592094.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "Visually verified solo lord_shiva: Lord Shiva meditating with trishula, damaru, and crescent moon",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "bad9b36b892064890c8a2ff28da081489c9fd4ba612aed609d802d39dc4917ef"
+    },
+    "assets/gods/lord_shiva/211174979422724.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c3b133aa97d00e4b168e8f203107e01d1335cfcd90da132c20ec78bc9cbbc3cd"
+    },
+    "assets/gods/lord_shiva/21673641952884872.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "348ad1b99ad21dcb16f14735b0492608894ff55844202d80dea8a1e338a50db0"
+    },
+    "assets/gods/lord_shiva/28499410138414139.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "baf12a8131ad750161b199e7d8e2e197a12910aa1f817213fa7817d577062e13"
+    },
+    "assets/gods/lord_shiva/28640147625686972.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "4d56c8e19bbcc6a0afcfcf664b9d4bbd7df158d58b8f59f68f5a5019445f6d0e"
+    },
+    "assets/gods/lord_shiva/29203097581298867.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "09684e5d492b149dc48d07377f2a9c19b36a3db29f7e3afb9d4b6c4d2d816197"
+    },
+    "assets/gods/lord_shiva/305541155993081742.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "da87e4a50293eecd08253925089bf3df504663b5f3b46269af2511942f374266"
+    },
+    "assets/gods/lord_shiva/32299322323911569.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "78f0b575fda1ec399d8ce2e9456a1ec484e7d58fc5acf83f9c77b1814ee3ec9b"
+    },
+    "assets/gods/lord_shiva/323203710768702543.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "b5981ad25086195f21c1ceb20ed1147315b024df9ff990be169f41e1a6ef52c1"
+    },
+    "assets/gods/lord_shiva/379780181101153194.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "47f8cc7ec2f371e989ecc7cede9077a8742feee2acb75926f7f6b96c8f37fbd3"
+    },
+    "assets/gods/lord_shiva/40954677858920819.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1619",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1808ae69e98d7bff7b6dd8d0f0b038b864057c3e0b03cb1ebc9d90ae8471ce13"
+    },
+    "assets/gods/lord_shiva/500744052340440108.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "db0d1da3a227e956c69126da58a6be145b4d39f05d92f245f7a6a961e89fc669"
+    },
+    "assets/gods/lord_shiva/519954719501412109.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1084",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "e79ff9ce29c6dda16ab71ce1fbd31095767b22526106b8a450a16a55ec3d6d7d"
+    },
+    "assets/gods/lord_shiva/519954719505341635.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "f9f4b069f44d407f784093eda47dd0f86aa5bc1a6d8dd696fe05b03b611f0de1"
+    },
+    "assets/gods/lord_shiva/519954719505564570.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "56df450aeab6edb57f19bb46b53b3459dd96870a1b35ff524c9ba43d6adb0c1c"
+    },
+    "assets/gods/lord_shiva/61080138756867458.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "735:1059",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "f2e03fae104065098004c65df7ff35a1cf25252731c6031a9bf3d6a928933878"
+    },
+    "assets/gods/lord_shiva/61291244923559751.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "48829fd557e4e252975531e2251a1441191aa9f78b3f44ca063378d449dec502"
+    },
+    "assets/gods/lord_shiva/62980094796232495.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "d46107bd417b182eab949385c056856a1841c3616b338c61c0067c1edb05e70b"
+    },
+    "assets/gods/lord_shiva/668151294810858371.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "e320ceacf158a6362f38c98eb5b9539daa25a44ce30206592391418fd093416a"
+    },
+    "assets/gods/lord_shiva/765893480418562795.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "109d14d8b2812507ddd744b5073c03794cac0e4bce60def9aab76c1490e5be9d"
+    },
+    "assets/gods/lord_shiva/788200372314322721.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "29b6203e289d8ae1653e1ba17ff25cedba4dfda071f445d60b32aa8a65ffbce9"
+    },
+    "assets/gods/lord_shiva/860117228882169735.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a8db251268186259865365708434fc5080f328ea68839017bdd40798a5931e98"
+    },
+    "assets/gods/lord_shiva/Arunachalam thirunamalai Shiva.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "2a1fb3f7978de38397f45e0b16826cdbf64c81900366c21137ce8c1f013b641c"
+    },
+    "assets/gods/lord_shiva/Blessings of Shiv Parivar 🕉️✨.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c7978b7fc8f353725e553dd56ab5e3589deec8502ab8e781467e1ae639349c09"
+    },
+    "assets/gods/lord_shiva/ChatGPT Image May 29, 2026, 11_43_12 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "62c73543244e5c1fdec5db771c75b84d3fc62e15e5abe04026b6fb524943270b"
+    },
+    "assets/gods/lord_shiva/ChatGPT Image May 29, 2026, 11_43_17 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a158df12ea2f4ad6b74714f40caacda8c0349b0ce619d354dc824bf578e61987"
+    },
+    "assets/gods/lord_shiva/ChatGPT Image May 29, 2026, 11_43_22 AM (1).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "59984781cafd0faa82862e3d7d34c6a305c9c2d6ee8b46e5da2840897a6676c7"
+    },
+    "assets/gods/lord_shiva/ChatGPT Image May 29, 2026, 11_43_23 AM (2).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "efe769fe61be5bbae3abcf21f257c8f20342d382e5bacbe249a6dce4c558a9d7"
+    },
+    "assets/gods/lord_shiva/ChatGPT Image May 29, 2026, 11_44_33 AM (1).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "1215:1295",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "dcced1b86d66787242817b4dde16016898a8a80358db50fba286eecc2ba41e3d"
+    },
+    "assets/gods/lord_shiva/ChatGPT Image May 29, 2026, 11_44_36 AM (2).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "1:1",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "542699c3708313aa5657c9acd22bd85125bd867f111d0416fe392b5e69bb2dfe"
+    },
+    "assets/gods/lord_shiva/ChatGPT Image May 29, 2026, 11_45_22 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "1147:1372",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "febf85d26e0440eb78938e4a3b7474368b5a94a6e2ee410741742e7555195397"
+    },
+    "assets/gods/lord_shiva/ChatGPT Image May 29, 2026, 11_45_31 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "1147:1372",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "febf85d26e0440eb78938e4a3b7474368b5a94a6e2ee410741742e7555195397"
+    },
+    "assets/gods/lord_shiva/Divine Trident of Cosmic Power⚡️🔱 Powerful Shiva Trishul Wallpaper in Blue Cosmtic Energy.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "e6912e24a48542f17fd5c5f11a4ce417d2f74bee5d410acf0b1c71889a3db7af"
+    },
+    "assets/gods/lord_shiva/Har Har Mahadev wallpaper.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "0c867f4a935c3a906bde4d5b04695278bfb3a0ec1689d2a8770d6244e566feed"
+    },
+    "assets/gods/lord_shiva/har har Mahadev 💝💞💝🫀💞🥺🥺🥺🥺🥺🥺🥺🥺🥺 (1).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "529bd48a1845d98bf5d2c1b5ec713d43a8fe1ab68727c29b89842222f5cbb38a"
+    },
+    "assets/gods/lord_shiva/Har Har Mahadev.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1b47c4e39b353713cebeb8f62141716e9f067a09038bffbdd208cc75450be236"
+    },
+    "assets/gods/lord_shiva/har har Mahadev 🚩🙏.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3d236e0b1944f4e14ef57c553f9a875cede879bea78b744e9ea379ec51177ba0"
+    },
+    "assets/gods/lord_shiva/Har Har Mahadev 🔱🔱🔱   @followers.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "291a79df5055622dcb21b8447b341dcf29617464dfe9304e0517bc4ad5926754"
+    },
+    "assets/gods/lord_shiva/har har Mahadev 💝💞💝🫀💞🥺🥺🥺🥺🥺🥺🥺🥺🥺.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "8c15e7ee298015bc5a5e87e479ac6f602b6e162df420cb3786a589a7b0177532"
+    },
+    "assets/gods/lord_shiva/Jai Kedar Baba 🙏.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ae174af3e1e4da3e151cea99d459edfd238436ef74d7f3b1ee1bea855dfa007d"
+    },
+    "assets/gods/lord_shiva/Lord Shiva,Mahadev,Somnath,Mahakaleshvar,Kedarnath,Shiva_.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "d1b6347bcc09d2292df92356e05d4c1a9f914b8b810244181047d2e1855c452f"
+    },
+    "assets/gods/lord_shiva/Mahadev (1).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1096",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ca4c41d9a3409fe057c72003925c43052c0c1aa6314cd6dd0cddbd2b01c44113"
+    },
+    "assets/gods/lord_shiva/mahadev (2).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "89d106631ca777f3a3065559504cdf42546b9f2d0de50324a97b15e0a6606134"
+    },
+    "assets/gods/lord_shiva/Mahadev Blessings  _ Divine Lord Shiva Wallpaper.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a6fd501c37b2d4d8396793fbeede38dda02c8dc70960eec9c145f644f716ce0b"
+    },
+    "assets/gods/lord_shiva/Mahadev Shiva Power Aesthetic 🔱.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "73de02a977cf329f3adff1abbfdc841914bfd540b90e2f152ec42ca9bdab8798"
+    },
+    "assets/gods/lord_shiva/Mahadev 🙏❤️.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "536533bd76e7a12a24f6321490034c74a5e43a9b4690d172b7318792d856f834"
+    },
+    "assets/gods/lord_shiva/Mahadev.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "6ab594d45eb429427f43438f2b27e1e4b2374d967fa796a78e4bfa5c403bf426"
+    },
+    "assets/gods/lord_shiva/Nataraja_ The Cosmic Dance.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "8175ed1193e53e75bcd9aa4c6dfc237e9063828b56ca0baedba8bbccaedb8b07"
+    },
+    "assets/gods/lord_shiva/Shankar.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "e058a2b8cee0f2acc3b389070383604ad1a1e1ad4470fda1a044c1ee893072ed"
+    },
+    "assets/gods/lord_shiva/Shiv Ai Photo #shiv #mahadev.jpg": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:25:33.699Z"
+    },
+    "assets/gods/lord_shiva/🕉️ Namah Shivaya 🔱.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_shiva",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "2f2527d8e6c5aaed10f342725965dd75d5c81c1c671ed4274a9dc94bc85efb42"
+    },
+    "assets/gods/lord_vishnu/ChatGPT Image May 29, 2026, 11_57_34 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_vishnu",
+      "candidate_avatar": null,
+      "aspect_ratio": "1402:1122",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "d4b7f2c7a149f7c50fdedd5c2c3d871700d1cb97dbef3116ef500d7dadba144e"
+    },
+    "assets/gods/lord_vishnu/ChatGPT Image May 29, 2026, 11_57_43 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_vishnu",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "b172cde941bf939a0492aa0a8e42f44e1002ccd998ddbf99b0be09dac5fa0df5"
+    },
+    "assets/gods/lord_vishnu/ChatGPT Image May 29, 2026, 11_57_47 AM.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_vishnu",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "5e51b9b531b39e5b5ec0070c1e9bf9f1f26b433922da5e3a6f30e7600fb4dd13"
+    },
+    "assets/gods/lord_vishnu/ChatGPT Image May 29, 2026, 11_57_51 AM.png": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "lord_vishnu",
+      "candidate_avatar": null,
+      "aspect_ratio": "1024:1536",
+      "notes": "",
+      "timestamp": "2026-11-17T18:25:43.661Z"
+    },
+    "assets/gods/lord_vishnu/ChatGPT Image May 29, 2026, 12_02_17 PM (1).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_vishnu",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c4df904dd3bee277b9eb05e5c616a86b45a12813b6ef1dcfa6727b7e10bfe05c"
+    },
+    "assets/gods/lord_vishnu/ChatGPT Image May 29, 2026, 12_02_18 PM (2).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "lord_vishnu",
+      "candidate_avatar": null,
+      "aspect_ratio": "1024:1536",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c561de712a3ff862446b98317b15cd7c66b19e3ae2e41b98c38ad879d0708ca1"
+    },
+    "assets/gods/narasimha/downloaded-file (1).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a060ab6fe76aef222c461eb3c0ff7de08a3e7575c369224446d206a701300b6a"
+    },
+    "assets/gods/narasimha/downloaded-file (1).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1024:1536",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "fdb84b8b5cabd07def31476e30ea30415f5e3e181a4384bfb3efb2556bf0467f"
+    },
+    "assets/gods/narasimha/downloaded-file (10).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "bcc8b3353c712025977735bb122c7291bfe62ed4c8dc50ba5d0878314adc705a"
+    },
+    "assets/gods/narasimha/downloaded-file (11).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "82d68d97e93235ede659fdd4d0fe0ead6823eef5a6cfae8eb8bb8f962ffa39d5"
+    },
+    "assets/gods/narasimha/downloaded-file (2).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "11cf62db5ff8ce106af1bc137f4c184e5651fadb806e5447d1e56d5872b7d04a"
+    },
+    "assets/gods/narasimha/downloaded-file (2).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "8cbfdb649fae1fd01f12a0e8f4aa9e646ee3b48902a9ae60906bd3d09ebead0c"
+    },
+    "assets/gods/narasimha/downloaded-file (3).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ee8b1b203cf83b4ec44da682b9b49906a27761da342f0c217d9cef0aa9b5341f"
+    },
+    "assets/gods/narasimha/downloaded-file (3).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "692bc353d6b756fbf18fe04ac7d78ae818f4cfc957c755a16a3ef4acd421b33a"
+    },
+    "assets/gods/narasimha/downloaded-file (4).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "98db087c142d10b69c754948dc050dfa2a550a32adc7433af79c4f5bdc5903b5"
+    },
+    "assets/gods/narasimha/downloaded-file (4).png": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1024:1536",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "fea32a47f772057f562e4945354e3f983277225b63bfe855d94f6b955969e643"
+    },
+    "assets/gods/narasimha/downloaded-file (5).jpeg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1:1",
+      "notes": "",
+      "timestamp": "2026-11-17T18:26:14.039Z"
+    },
+    "assets/gods/narasimha/downloaded-file (6).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a18223349018e66fb6f02af4ea968c00ca9abc9a8e56aa958e05f5626aaea900"
+    },
+    "assets/gods/narasimha/downloaded-file (7).jpeg": {
+      "decision": "DUPLICATE",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-11-17T18:26:16.452Z"
+    },
+    "assets/gods/narasimha/downloaded-file (8).jpeg": {
+      "decision": "DUPLICATE",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:26:23.984Z"
+    },
+    "assets/gods/narasimha/downloaded-file.jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1024:1536",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "b1157cd6b63a62f79da4ccb08611da3fcc68cd59fd1d257ea3170ec3e68f18e0"
+    },
+    "assets/gods/narasimha/downloaded-file (9).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "20ce2e4379cdea8202bcb3a5817ba0526a90e67583da859eb5be5119257faeab"
+    },
+    "assets/gods/narasimha/downloaded-file.png": {
+      "decision": "APPROVED",
+      "candidate_deity": "narasimha",
+      "candidate_avatar": null,
+      "aspect_ratio": "1149:1369",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "7ab3622170ae42ddcfd83ebe7c2aa0bb9d3c409dcf102d1b6243545ede04b9cc"
+    },
+    "assets/gods/parvathi/ChatGPT Image May 29, 2026, 09_16_58 PM.png": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "parvathi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-11-17T18:26:32.444Z"
+    },
+    "assets/gods/parvathi/ChatGPT Image May 29, 2026, 09_17_04 PM.png": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "parvathi",
+      "candidate_avatar": null,
+      "aspect_ratio": "1122:1402",
+      "notes": "",
+      "timestamp": "2026-11-17T18:26:35.024Z"
+    },
+    "assets/gods/parvathi/replicate-prediction-73y2rrxpb5rmt0cyehmbdkr680.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "parvathi",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:26:36.042Z"
+    },
+    "assets/gods/parvathi/replicate-prediction-f5v1aw0941rmy0cyehmb8ryw2c.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "parvathi",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "63df600c138be92f4ea1292d8f01bf0fdd3792d54107ba37fbda505ba8b7ae56"
+    },
+    "assets/gods/parvathi/replicate-prediction-fmrqxxc9edrmr0cyehktdjg9j8.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "parvathi",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:26:41.418Z"
+    },
+    "assets/gods/parvathi/replicate-prediction-ncmr98ejnnrmy0cyehjvn5fy7r.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "parvathi",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:26:44.398Z"
+    },
+    "assets/gods/parvathi/replicate-prediction-pxwbgv80rdrmw0cyehkvnxwy1c.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "parvathi",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:26:45.236Z"
+    },
+    "assets/gods/ram/#श्री राम नवमी#🏹.jpg": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-11-17T18:26:47.330Z"
+    },
+    "assets/gods/ram/1123788913290228027.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "Visually verified solo ram: Lord Rama idol with golden bow and arrow",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "dca17f3aa9b6b5a87eab44997a1971ad23e10c406eb4acc54b46c1ee5a28eb1a"
+    },
+    "assets/gods/ram/1129910994025990850.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "735:1094",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "7a932f099f649fc7379170301fc9d6bacc2fb96187fdc50351ba9a1b98b362de"
+    },
+    "assets/gods/ram/1147784655035139776.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "d0eee4f6a1569f5c0affb02e8556b62ebe9f2766ee5289984084fb92c10df32e"
+    },
+    "assets/gods/ram/11822017767565915.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a5e2341a4f497defa8bd4851ac9fd95f326d0fc2e613ebb3bda391452a46bab8"
+    },
+    "assets/gods/ram/288793394875409613.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "79b491fd730969ab1ca5c1fbbf76865996bb843a60588b5dcf552ccf2ed00973"
+    },
+    "assets/gods/ram/288793394875409641.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "92b597976f4e2466413c97e53e82efa96a797e26936adc10b01855a5577e8620"
+    },
+    "assets/gods/ram/288793394875933562.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3c168d4f76d7ca02c682c5b453925370227079f7aa60d360f2a8960a00bcb0b2"
+    },
+    "assets/gods/ram/288793394875933565.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "eb7183830212fc93a3b9e7650e276f3b976cf17194ec1f1eb3fb040519ea4b55"
+    },
+    "assets/gods/ram/606860118581032440.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "62486978de8bd925cd7511b0c580f2c66f7e9931392e4184b8a8df0f067caad3"
+    },
+    "assets/gods/ram/667236501123797415.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "31371c61ecb925351716b4d13522d328389447e156e7fd7427666f236d034f6c"
+    },
+    "assets/gods/ram/748301294391365821.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c214f91c49355a52c088a1bc9e3d3ad42028b9338cb64779ad91ee9a9b5dfbb6"
+    },
+    "assets/gods/ram/784681935140313727.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "cd245f6cee046125cf4134d604b0e0115e58bbef4d7088c0dd81a840f22e9ff0"
+    },
+    "assets/gods/ram/831336412507702698.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "eb4e26f34db7fd5fb65afedc77d3bbd7596247b2b9b72d0e6a65dd4c46bcee4c"
+    },
+    "assets/gods/ram/854346991857495718.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1765862975cd238b00550259c86fd3f516e6b2949e72a36d446170cf515c5d50"
+    },
+    "assets/gods/ram/944911565576404544.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a92a46e899a4f0ef94c6e1b6c9ff25296d87502a686f15058d2d0f154c2410ba"
+    },
+    "assets/gods/ram/991917886699977093.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "77d7b20656da3821b2500df56c64a1dcd48fe44585833cf71d95acb7061a2ffe"
+    },
+    "assets/gods/ram/downloaded-file (1).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "1080:1343",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "08bfcc885015b98673995428e6b22176a4a43bc80eec8febade6b5150f8ccc8e"
+    },
+    "assets/gods/ram/downloaded-file (2).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "8ad407edd20d715a4b04c522caf6ef24eaf703094a4171520ff690a6b0b42c3e"
+    },
+    "assets/gods/ram/downloaded-file (3).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "d8b8ca714046e1bbe4faf105b84d62c74cbe929e9e8e7bd6fb6b4a1ad97c8614"
+    },
+    "assets/gods/ram/downloaded-file (4).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "be00024fd7c0a781265cb9932438bdac55b0655ca8de739980f4e0ba47ea5e5c"
+    },
+    "assets/gods/ram/downloaded-file (5).jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "d4ae212163c6ecf8a0d40fb4f8ea5c2135895e6994747a6c50c76126d980536c"
+    },
+    "assets/gods/ram/downloaded-file (6).jpeg": {
+      "decision": "DUPLICATE",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:27:16.078Z"
+    },
+    "assets/gods/ram/downloaded-file.jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ed7562e9c2e85085b59b30e22e92bb5db5cab06eea081582457c8ca577528553"
+    },
+    "assets/gods/ram/Jai shree Ram.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": "ram",
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "e232c18982832bbb7b18b4149507f5485e4b6f20676efa42e11820a0570f9211"
+    },
+    "assets/gods/ram/jay jagannath.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "8712a337ebfd9825669ab32f54c0f5d4a800875292dc5f31e85d0dfa62d5069d"
+    },
+    "assets/gods/ram/Jay shree Ram 🙏❤️.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": "ram",
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "b61bbd17fc69161b74d11d1383bb69141aa24d5dc7335372607b96104e5cfe73"
+    },
+    "assets/gods/ram/Jay shree Ram.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": "ram",
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a6744b6cb0d78d3e8fbfbc3ef4932d25dcdc52a148726952e440d11332f99ec9"
+    },
+    "assets/gods/ram/lord Rama with hanuman.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "hanuman",
+      "candidate_avatar": null,
+      "co_depicted_deities": [
+        "hanuman",
+        "ram"
+      ],
+      "allow_solo": false,
+      "aspect_ratio": "9:16",
+      "notes": "DUAL_DEITY_COMPOSITE: Depicts Lord Hanuman with Lord Rama. Restricted to dual narrative scenes; prohibited for solo-Hanuman scenes.",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "b8a9db875a4c09ac8e5c0bf7a832a0af87b49d9d4aad8ee8cdc769121e620f99"
+    },
+    "assets/gods/ram/Radhe Radhe.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:27:24.072Z"
+    },
+    "assets/gods/ram/ram.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": "ram",
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3c65a73e0694a6dd8d83ccdb0462fc8b9786c260d67c0cfef08ebde4587e4173"
+    },
+    "assets/gods/ram/मेरे राम 🌸🌼🌿.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "2ef39368d25630fd6fc4e81a65ead7038bc1403a8fc1be2bf95791e040b9766b"
+    },
+    "assets/gods/subramanya/1076571485939987930.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "1f1750170419a582a2b1864e8e88d973bb056ab2ef3b63e3344b7018d1c4d59c"
+    },
+    "assets/gods/subramanya/1149051292456814571.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "Visually verified solo subramanya: Sacred golden Vel of Lord Subramanya",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "520c7da68cf1420f38f9827ff53021cf31fa95eb504643f9fdb70b29544975b6"
+    },
+    "assets/gods/subramanya/29273466323070407.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:855",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "5e10b812adb6c47366bb0107b137e041e2d8da8f3abed2798d335da17a63ab35"
+    },
+    "assets/gods/subramanya/519954719503873091.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c119f1ac68673513cc2bed8479eb063f9adba648c89a1ec2689ce36065fd309f"
+    },
+    "assets/gods/subramanya/519954719504916345.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a9326bc305dcf09ae4129778e48624b62fb5f13b7aad05ed8161c03e4635151f"
+    },
+    "assets/gods/subramanya/519954719505038124.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "5b48b44300ff4d24ebc406f722570424db544dd02d71eb5a06aafd9c04f8d2e2"
+    },
+    "assets/gods/subramanya/519954719505040392.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "0f747e0fdd29760c22b583c992da42082b2114827a86d56770c939ad4b6b74b8"
+    },
+    "assets/gods/subramanya/519954719505413425.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "e3a138d08adcd4dd2eb85d8a7237d7c8b968e13f43f47be6f46133f259690856"
+    },
+    "assets/gods/subramanya/519954719505570999.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "41c37c0678ed6be4dd62f6135a2bf3541be361d9fe0433d92f5384d594faf00e"
+    },
+    "assets/gods/subramanya/565412928237684719.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "2811b23361a13d457d242a504290c83cb50f31a999e2cd775faa64f5d33220cb"
+    },
+    "assets/gods/subramanya/666040232438222196.jpg": {
+      "decision": "DUPLICATE",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:27:41.216Z"
+    },
+    "assets/gods/subramanya/653373858488190827.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "bc2ca76fa6f339453b79b0a4d2ea3f6fcfe64dd59431907dfb564ee77cba0160"
+    },
+    "assets/gods/subramanya/692006299039181953.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ba90197d629234f2c5d9ef64a1593e478394d5161801ebd6241158c00cf1e599"
+    },
+    "assets/gods/subramanya/831266043765614353.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "f4da8be91ff323213086b82ebfbc3ce039a9d1ab7cc12162818966250855011a"
+    },
+    "assets/gods/subramanya/871024384194562736.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "6f64b7ea7d47be55a6699a345547acc6b7590f9accc09a9e6e56567050aa579b"
+    },
+    "assets/gods/subramanya/892064638705114296.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "a5d73a150b9df4af53eb08aa094a05b7607afd03a2a3da6560441d87092705cf"
+    },
+    "assets/gods/subramanya/909727193511809503.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3e9949e70592c8eae1450b0ec707ffa286ecd38e84299dbb5f441fe0dee4bb4a"
+    },
+    "assets/gods/subramanya/973059063256365987.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "0feb466d0a91f19e14c682e22778e118e5038985c61d0e9d1c7484772fc61859"
+    },
+    "assets/gods/subramanya/download (1).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:910",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "bc2ceaf184c2f4fec72738228a0e80b768f7ca47cc82e9a0d882cbda019bed2b"
+    },
+    "assets/gods/subramanya/download (10).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "1:1",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "cb48d227c4382b5cde87bcd001c711bbf0459ebf1d621ab233f0efb0a7848080"
+    },
+    "assets/gods/subramanya/download (11).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "1:1",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "79678a2db1c49af266ced4dd1f0e680207f14fea1130b79eb2cb8d46d5a13542"
+    },
+    "assets/gods/subramanya/download (12).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "735:907",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "68ab317344277b01e9f8a0d8d2c95db4df39a14eaf297e0fbe093dcdcce48745"
+    },
+    "assets/gods/subramanya/download (2).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "8a1aafe30003d5e09287b71f708d994ac37d1828fd5fc11e12dba1c661363cb6"
+    },
+    "assets/gods/subramanya/download (3).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "eb3d7c7cf52b04441e50b8f559bc214d23790e1c944ccb0b12893d43934e8ebe"
+    },
+    "assets/gods/subramanya/download (4).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "27e9361e2a35939fbbd49577e76bdc4997d77d31674d97059a419394ab4f90f7"
+    },
+    "assets/gods/subramanya/download (5).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3454e4923a15c33554478e60f705ed0d24480fe6e374cee50c774d44da35eb33"
+    },
+    "assets/gods/subramanya/download (6).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "3c9b6154d300a21027aca97bce19a01f8a367990915e166904ac3ce8876cf6ff"
+    },
+    "assets/gods/subramanya/download (7).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "1:1",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "f2c3533dfea505cfb048a4a9d31438d74c61cbc8c12efd052f0b6450fa3ad726"
+    },
+    "assets/gods/subramanya/download (8).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "1:1",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "f2ae3ffd6ae8f6fbf164dcb7981a4d27c76f343341bdde5ea5a7adc597617b83"
+    },
+    "assets/gods/subramanya/download (9).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "1:1",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "d77cfe4f5c243afef8dd75ff0455cb0e54171050ee6014ae375d0f45e79f59b5"
+    },
+    "assets/gods/subramanya/downloaded-file.jpeg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "ec358df1526a6265f22b4befcf81bcfa6b3b47ab7a1e08317d69ade7335feb35"
+    },
+    "assets/gods/subramanya/HD Photo Frame Of Manikanta.jpg": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "ayyappa",
+      "candidate_avatar": "manikanta",
+      "aspect_ratio": "9:16",
+      "notes": "MISCLASSIFIED: Depicts Lord Manikanta (Ayyappa), not Lord Rama or Subramanya. Excluded from Rama selection; quarantined from trusted registry.",
+      "timestamp": "2026-11-17T18:28:06.499Z"
+    },
+    "assets/gods/subramanya/Kali and murugan.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "kali",
+      "candidate_avatar": null,
+      "co_depicted_deities": [
+        "kali",
+        "subramanya"
+      ],
+      "allow_solo": false,
+      "aspect_ratio": "9:16",
+      "notes": "DUAL_DEITY_COMPOSITE: Depicts Goddess Kali with Lord Murugan. Restricted to dual narrative scenes; prohibited for solo-Kali scenes.",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "57175e86227e4951ef1abb8f8874f2cd783df09bddbf9136744506b680618af8"
+    },
+    "assets/gods/subramanya/Kali maa with child poster Paper Print - ANSHUL DICAPRIO posters - Religious posters in India - Buy art, film, design, movie, music, nature and educational paintings_wallpapers at Flipkart_com.jpg": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "kali",
+      "candidate_avatar": null,
+      "aspect_ratio": "204:300",
+      "notes": "",
+      "timestamp": "2026-11-17T18:28:09.634Z"
+    },
+    "assets/gods/subramanya/lord murugan.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:919",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c08379e4213096d6d0d9767a2250f63e6eeeef90789a8da56c8cce3afe7be93e"
+    },
+    "assets/gods/subramanya/Majestic Lord Murugan Statue wallpaper.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "70b02faf9fe7117ebd89419d65e336fae11cbf47e206abf94b9755ca2c1b8b31"
+    },
+    "assets/gods/subramanya/Movie poster.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "3:4",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "c92d5c9eeb1fa179f3c96e808e439a01653dad53c9335d51261df3cb747fe8b2"
+    },
+    "assets/gods/subramanya/murga temple.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "48478e8c80584f767601e9d5750e619422e51c80c5564191be04ed4bd01cc069"
+    },
+    "assets/gods/subramanya/Murugan Peacock 4K wallpaper.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:1104",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "4e63687956d825e748c744b5dccde26d2f5d7f15fccab46da49bc481c0c35b9e"
+    },
+    "assets/gods/subramanya/Murugan wallpaper by THE BHAKTI GALLERY - Download on ZEDGE™ _ 1287.jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "bfb9a5708d5760ad358d21c412bbcd5a13904e7dc2dfac6e1053eba197d4070e"
+    },
+    "assets/gods/subramanya/Parvati Have Time For Her Children (Vinayagar Murugan).jpg": {
+      "decision": "APPROVED",
+      "candidate_deity": "subramanya",
+      "candidate_avatar": null,
+      "aspect_ratio": "736:581",
+      "notes": "",
+      "timestamp": "2026-12-02T17:30:00Z",
+      "reviewer": "vr001158-lab",
+      "sha256": "59fd6d93b7f75c62462e3b2089d3ccec4084fb20604e070a245a208c9be1a369"
+    },
+    "assets/gods_processed/ram/horizontal/1116118720173406492__img_tmp.mp4": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "ram",
+      "candidate_avatar": null,
+      "aspect_ratio": "unknown",
+      "notes": "",
+      "timestamp": "2026-11-17T18:28:17.726Z"
+    },
+    "data/render_only/run_20261113_131739_NARRATED/thumbnail.png": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "16:9",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:01.494Z"
+    },
+    "data/render_only/run_20261113_131739_NARRATED/video_short.mp4": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:28:36.449Z"
+    },
+    "data/render_only/run_20261113_131739_NARRATED/video_short_20261113_131950.mp4": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:28:37.714Z"
+    },
+    "data/render_only/run_20261113_131739_NARRATED/visuals/ChatGPT Image May 29, 2026, 11_57_34 AM.png": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "1402:1122",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:13.130Z"
+    },
+    "data/render_only/run_20261113_131739_NARRATED/visuals/ChatGPT Image May 29, 2026, 11_57_43 AM.png": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:15.652Z"
+    },
+    "data/visuals/run_20260813_191704/scene_1.png": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "unknown",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:20.074Z"
+    },
+    "data/render_only/run_20261113_131739_NARRATED/visuals/kurma_avatar_mandara_mountain_samudra_manthan.png": {
+      "decision": "PROPOSED_FOR_APPROVAL",
+      "candidate_deity": "lord_vishnu",
+      "candidate_avatar": "kurma",
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:22.342Z"
+    },
+    "data/visuals/run_20260813_191704/scene_2.png": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "unknown",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:24.932Z"
+    },
+    "data/visuals/run_20260813_191704/scene_3.png": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "unknown",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:25.526Z"
+    },
+    "data/visuals/run_20260813_191704/scene_4.png": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "unknown",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:26.125Z"
+    },
+    "data/visuals/run_20260813_191704/scene_5.png": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "unknown",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:26.951Z"
+    },
+    "data/visuals/run_20260813_192551/scene_1.png": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:31.742Z"
+    },
+    "data/visuals/run_20260813_192551/scene_2.png": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:32.928Z"
+    },
+    "data/visuals/run_20260813_192551/scene_3.png": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:33.589Z"
+    },
+    "data/visuals/run_20260813_192551/scene_4.png": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:34.160Z"
+    },
+    "data/visuals/run_20260813_192551/scene_5.png": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:36.729Z"
+    },
+    "data/visuals/run_20260813_194709/scene_1.png": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "unknown",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:37.567Z"
+    },
+    "data/visuals/run_20260813_194709/scene_2.png": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "unknown",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:38.373Z"
+    },
+    "data/visuals/run_20260813_194709/scene_3.png": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "unknown",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:38.871Z"
+    },
+    "data/visuals/run_20260813_194709/scene_4.png": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "unknown",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:41.617Z"
+    },
+    "data/visuals/run_20260813_194709/scene_5.png": {
+      "decision": "BROKEN_ASSET",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "unknown",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:43.013Z"
+    },
+    "data/visuals/run_20260813_194729/scene_1.png": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:45.162Z"
+    },
+    "data/visuals/run_20260813_194729/scene_2.png": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:45.993Z"
+    },
+    "data/visuals/run_20260813_194729/scene_3.png": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:54.983Z"
+    },
+    "data/visuals/run_20260813_194729/scene_4.png": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:55.752Z"
+    },
+    "data/visuals/run_20260813_194729/scene_5.png": {
+      "decision": "UNCLEAR_IDENTITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:56.527Z"
+    },
+    "data/visuals/run_20260813_223645/scene_1.png": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:29:58.443Z"
+    },
+    "data/visuals/run_20260813_223645/scene_2.png": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:30:00.691Z"
+    },
+    "data/visuals/run_20260813_223645/scene_3.png": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:30:01.467Z"
+    },
+    "data/visuals/run_20260813_223645/scene_4.png": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:30:02.081Z"
+    },
+    "data/visuals/run_20260813_223645/scene_5.png": {
+      "decision": "WRONG_DEITY",
+      "candidate_deity": "unclassified",
+      "candidate_avatar": null,
+      "aspect_ratio": "9:16",
+      "notes": "",
+      "timestamp": "2026-11-17T18:30:02.685Z"
+    }
+  }
+}

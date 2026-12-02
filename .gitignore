@@ -32,7 +32,8 @@ uploaded_archive/
 # Asset Quarantine & Backups
 assets/quarantine/
 data/backup_*/
-data/review/
+data/review/*
+!data/review/human_review_decisions.json
 data/test_*/
 data/render_only/
 

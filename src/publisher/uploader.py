@@ -185,7 +185,24 @@ def publish_video(
             default_audio_language = "te",
         )
     except Exception as exc:
-        raise PublishError(f"YouTube video upload failed: {exc}") from exc
+        detail = str(exc)
+        resp = getattr(exc, "resp", None)
+        status = getattr(resp, "status", None) if resp is not None else None
+        raw_content = getattr(exc, "content", None)
+        reason = ""
+        if raw_content:
+            try:
+                err_json = json.loads(raw_content.decode("utf-8", errors="replace") if isinstance(raw_content, (bytes, bytearray)) else str(raw_content))
+                errors_list = err_json.get("error", {}).get("errors", [])
+                if errors_list and isinstance(errors_list, list):
+                    reason = errors_list[0].get("reason", "")
+            except Exception:
+                pass
+        prefix = f"YouTube video upload failed"
+        if status or reason:
+            meta_parts = [p for p in (f"status={status}" if status else "", f"reason={reason}" if reason else "") if p]
+            prefix = f"YouTube video upload failed ({', '.join(meta_parts)})"
+        raise PublishError(f"{prefix}: {detail}") from exc
 
     if not video_id:
         raise PublishError("YouTube API returned empty video ID")
