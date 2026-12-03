@@ -652,8 +652,9 @@ Requirements:
    - Scene 1: Introduce Lord Ganesha and His single tusk (ఏకదంతం) as the divine symbol of wisdom and sacrifice.
    - Scene 2: Describe Maharshi Veda Vyasa reciting Mahabharata verses at high speed, Ganesha's vow to write without pause, and the critical turning point: Ganesha's writing pen/instrument suddenly breaks.
    - Scene 3: Without halting the sacred recitation for a single second, Ganesha instantly breaks His own tusk to use as a stylus and continues writing, establishing the supreme ideal of unshakeable duty.
-3. Narration Length & Pacing: For Short format (target 35 to 45 seconds), provide substantial spoken narration (~80-110 words, 450-600 characters in native script) distributed across scenes (25-35 words per scene) so natural speech pacing genuinely lasts at least 35 to 45 seconds without brevity or artificial gaps.
-4. Structure:
+3. Opening Hook (CRITICAL): Scene 1 MUST start IMMEDIATELY with an engaging curiosity hook in {lang_name} (a compelling question or surprising revelation derived from Hook: "{hook}"). NEVER start Scene 1 with a generic channel welcome or greeting such as "Welcome to..." or "దివ్య దర్శనానికి స్వాగతం".
+4. Narration Length & Pacing: For Short format (target 35 to 45 seconds), provide substantial spoken narration (~80-110 words, 450-600 characters in native script) distributed across scenes (25-35 words per scene) so natural speech pacing genuinely lasts at least 35 to 45 seconds without brevity or artificial gaps.
+5. Structure:
    - "title": Title in {lang_name}.
    - "duration_seconds": Total duration in seconds (for 'short': 35 to 55 seconds, target ~45s; for 'long': 180 to 360 seconds).
    - "narration": Complete continuous voice narration text in {lang_name}.
@@ -729,6 +730,20 @@ Output must be ONLY valid JSON matching this schema:
                     )
                 script_data["language_code"] = language_code
                 script_data["generation_source"] = "gemini"
+                # Guarantee Scene 1 opens directly with a hook (strip generic welcome if present)
+                scenes = script_data.get("scene_scripts") or []
+                if scenes and isinstance(scenes[0], dict):
+                    s1_text = (scenes[0].get("voice_text") or "").strip()
+                    for wp in ("దివ్య దర్శనానికి స్వాగతం.", "దివ్య దర్శనానికి స్వాగతం!", "Welcome to Divine Dharshanam Daily."):
+                        if s1_text.startswith(wp):
+                            s1_text = s1_text[len(wp):].strip()
+                    hook_lead = (hook.split("?")[0] + "?").strip() if "?" in hook else hook.strip()
+                    if hook_lead and "?" not in s1_text[:120] and hook_lead[:20] not in s1_text:
+                        s1_text = f"{hook_lead} {s1_text}".strip()
+                    scenes[0]["voice_text"] = s1_text
+                    script_data["narration"] = " ".join(
+                        str(s.get("voice_text", "")).strip() for s in scenes if isinstance(s, dict)
+                    ).strip()
                 logger.info("Script generated via Google Gemini API (%s)", language_code)
                 return script_data
             logger.warning("Gemini script output failed schema validation: %s", err)

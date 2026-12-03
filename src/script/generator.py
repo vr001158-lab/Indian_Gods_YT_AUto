@@ -431,8 +431,8 @@ def _generate_fallback_script(brief: dict, language_code: str | None = None) -> 
         # Formulate voice text based on structure acts or descriptions
         if i == 0:
             voice_text = (
+                f"{hook_text} "
                 f"Welcome to Divine Dharshanam Daily. Today, we investigate the profound mystery of {title}. "
-                f"As we begin, consider this: {hook_text} "
                 f"Let us focus on this visual representation: {scene['description']}"
             )
             emotion = "Serene and mysterious"

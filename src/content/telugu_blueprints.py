@@ -1228,7 +1228,7 @@ def synthesize_telugu_brief(topic: str, deity_hint: str = "") -> dict[str, Any]:
             "scene_number": 1,
             "duration_seconds": 15,
             "description": f"{clean_topic} ప్రాముఖ్యతను తెలిపే దివ్య దేవాలయ ప్రాంగణ దృశ్యం.",
-            "voice_text": f"సనాతన ధర్మంలో అత్యంత మహిమాన్వితమైన {topic_display_te} దివ్య లీల మన మనస్సుకు ఎనలేని ప్రశాంతతను చేకూరుస్తుంది.",
+            "voice_text": f"{topic_display_te} వెనుక ఉన్న అసలు రహస్యం మీకు తెలుసా? సనాతన ధర్మంలో అత్యంత మహిమాన్వితమైన {topic_display_te} దివ్య లీల మన మనస్సుకు ఎనలేని ప్రశాంతతను చేకూరుస్తుంది.",
             "image_prompt": f"Cinematic divine Indian temple sanctorum, warm golden diya lamps glowing, ancient sacred atmosphere depicting {clean_topic}, 8k",
             "video_prompt": f"Slow camera tracking across sacred temple bells and soft incense smoke with golden sunbeams"
         },
@@ -1330,6 +1330,14 @@ def synthesize_telugu_script_from_brief(brief: dict[str, Any], content_type: str
                 # If stage meta-word was still present, fallback to clean narrative structure
                 clean_text = clean_spoken_narration(opening if i <= 2 else explanation if i <= 4 else message)
 
+            if i == 1:
+                for welcome_prefix in ("దివ్య దర్శనానికి స్వాగతం.", "దివ్య దర్శనానికి స్వాగతం!"):
+                    if clean_text.startswith(welcome_prefix):
+                        clean_text = clean_text[len(welcome_prefix):].strip()
+                hook_lead = (hook.split("?")[0] + "?").strip() if "?" in hook else hook.split(".")[0].strip()
+                if hook_lead and "?" not in clean_text[:120] and hook_lead[:20] not in clean_text:
+                    clean_text = clean_spoken_narration(f"{hook_lead} {clean_text}")
+
             scenes.append({
                 "scene": i,
                 "duration_seconds": v.get("duration_seconds", 15),
@@ -1338,7 +1346,7 @@ def synthesize_telugu_script_from_brief(brief: dict[str, Any], content_type: str
                 "emotion": "భక్తిపూర్వకం మరియు ప్రశాంతం",
             })
     else:
-        clean_text = clean_spoken_narration(f"దివ్య దర్శనానికి స్వాగతం. {hook} {opening} {explanation} {message}")
+        clean_text = clean_spoken_narration(f"{hook} {opening} {explanation} {message}")
         scenes = [{
             "scene": 1,
             "duration_seconds": 45,

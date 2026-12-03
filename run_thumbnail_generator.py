@@ -200,37 +200,68 @@ def main():
     out_img = THUMBNAIL_DIR / f"thumbnail_{timestamp}.png"
 
     try:
-        generator = PROVIDERS[provider_name]()
-        generator.generate_thumbnail(
-            title=main_title,
-            subtitle=subtitle,
-            output_path=out_img,
-            background_image_path=bg_image,
-            language_code=resolved_lang,
-            deity=deity,
-            main_event=decision.get("selected_topic"),
-            emotional_theme=decision.get("suggested_angle"),
-            visual_map_path=visual_map_file,
-            video_path=video_file,
-        )
-
-        # ── Analyze Thumbnail ─────────────────────────────────────────────────
-        analysis = analyze_thumbnail_file(
-            out_img,
-            expected_title=main_title,
-            language_code=resolved_lang,
-            allow_mock=(provider_name == "mock"),
-        )
-        if not analysis["valid"]:
-            print(f"\n❌ Thumbnail generation produced invalid image: {analysis['errors']}", file=sys.stderr)
-            sys.exit(1)
+        active_provider = provider_name
+        try:
+            generator = PROVIDERS[active_provider]()
+            generator.generate_thumbnail(
+                title=main_title,
+                subtitle=subtitle,
+                output_path=out_img,
+                background_image_path=bg_image,
+                language_code=resolved_lang,
+                deity=deity,
+                main_event=decision.get("selected_topic"),
+                emotional_theme=decision.get("suggested_angle"),
+                visual_map_path=visual_map_file,
+                video_path=video_file,
+            )
+            analysis = analyze_thumbnail_file(
+                out_img,
+                expected_title=main_title,
+                language_code=resolved_lang,
+                allow_mock=(active_provider == "mock"),
+            )
+            if not analysis["valid"]:
+                raise RuntimeError(f"Thumbnail validation failed: {analysis['errors']}")
+        except Exception as thumb_exc:
+            if active_provider == "pollinations" and "reuse" in PROVIDERS:
+                print(
+                    f"⚠️ Pollinations thumbnail generation failed ({thumb_exc}); "
+                    "falling back to 'reuse' provider (approved repository assets).",
+                    file=sys.stderr,
+                )
+                active_provider = "reuse"
+                generator = PROVIDERS[active_provider]()
+                generator.generate_thumbnail(
+                    title=main_title,
+                    subtitle=subtitle,
+                    output_path=out_img,
+                    background_image_path=bg_image,
+                    language_code=resolved_lang,
+                    deity=deity,
+                    main_event=decision.get("selected_topic"),
+                    emotional_theme=decision.get("suggested_angle"),
+                    visual_map_path=visual_map_file,
+                    video_path=video_file,
+                )
+                analysis = analyze_thumbnail_file(
+                    out_img,
+                    expected_title=main_title,
+                    language_code=resolved_lang,
+                    allow_mock=False,
+                )
+                if not analysis["valid"]:
+                    print(f"\n❌ Thumbnail generation produced invalid image: {analysis['errors']}", file=sys.stderr)
+                    sys.exit(1)
+            else:
+                raise
 
         # ── Write Metadata ────────────────────────────────────────────────────
         metadata = {
             "title":           title,
             "topic":           decision.get("selected_topic", title),
             "language_code":   resolved_lang,
-            "provider":        provider_name,
+            "provider":        active_provider,
             "resolution":      "1280x720",
             "format":          "png",
             "approved_source": decision["data_source"],

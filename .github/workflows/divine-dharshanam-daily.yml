@@ -52,9 +52,9 @@ on:
         default: ''
         type: string
       privacy_status:
-        description: 'YouTube Privacy Status (private by default, strictly enforced)'
+        description: 'YouTube Privacy Status (public by default)'
         required: true
-        default: 'private'
+        default: 'public'
         type: choice
         options:
           - private
@@ -229,7 +229,7 @@ jobs:
             CT="${CONTENT_TYPE_INPUT:-short}"
             FMT="narrated"
             LANG="te-IN"
-            PRIVACY="${PRIVACY_STATUS_INPUT:-private}"
+            PRIVACY="${PRIVACY_STATUS_INPUT:-public}"
             export YOUTUBE_PRIVACY_STATUS="$PRIVACY"
 
             if [ "$EXEC_MODE" = "render_only" ]; then

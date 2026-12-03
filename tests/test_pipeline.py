@@ -378,6 +378,16 @@ class TestPipelineOrchestrator(unittest.TestCase):
                 self.assertIn("status=403", str(cm.exception))
                 self.assertIn("reason=quotaExceeded", str(cm.exception))
 
+    def test_25_telugu_script_starts_with_hook(self):
+        """Telugu script synthesis opens directly with a curiosity hook, not a generic welcome."""
+        from src.content.telugu_blueprints import synthesize_telugu_brief, synthesize_telugu_script_from_brief
+
+        brief = synthesize_telugu_brief("Why Lord Shiva Wears a Snake Around His Neck")
+        script = synthesize_telugu_script_from_brief(brief, content_type="short")
+        s1_text = script["scene_scripts"][0]["voice_text"].strip()
+        self.assertFalse(s1_text.startswith("దివ్య దర్శనానికి స్వాగతం"))
+        self.assertIn("?", s1_text[:120])
+
 
 if __name__ == "__main__":
     unittest.main()

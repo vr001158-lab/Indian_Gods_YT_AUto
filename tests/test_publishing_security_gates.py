@@ -542,14 +542,14 @@ class TestPublishingSecurityGates(unittest.TestCase):
 
     # ── Test 22: Workflow publish mode security invariants ──────────────────
     def test_22_workflow_publish_mode_invariants(self):
-        """Workflow dispatch defaults to render_only, private privacy, and requires dual authorization."""
+        """Workflow dispatch defaults to render_only, public privacy, and requires dual authorization."""
         workflow_path = Path(".github/workflows/divine-dharshanam-daily.yml")
         text = workflow_path.read_text(encoding="utf-8")
 
         # Default execution_mode is render_only
         self.assertIn("default: 'render_only'", text)
-        # Default privacy_status is private
-        self.assertIn("default: 'private'", text)
+        # Default privacy_status is public
+        self.assertIn("default: 'public'", text)
         # Default dry_run is true
         self.assertIn("default: true", text)
         # publish option exists

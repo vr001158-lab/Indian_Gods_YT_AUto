@@ -586,6 +586,39 @@ class TestThumbnailCLI(unittest.TestCase):
         self.assertEqual(meta_data["title"], "వరాహ అవతార రహస్యం: మహావిష్ణువు భూదేవిని ఎందుకు రక్షించారు?")
         self.assertEqual(meta_data["language_code"], "te-IN")
 
+    def test_cli_pollinations_falls_back_to_reuse_on_error(self):
+        """If Pollinations fails, CLI falls back to reuse provider instead of aborting."""
+        d = _make_decision(title="Why Ganesha Loves Modak", deity="ganesha")
+        decision_file = self.decision_dir / "decision_20261113_130001.json"
+        decision_file.write_text(json.dumps(d), encoding="utf-8")
+
+        def _fake_reuse(self_gen, title, subtitle, output_path, **kwargs):
+            Path(output_path).parent.mkdir(parents=True, exist_ok=True)
+            Path(output_path).write_bytes(_make_valid_png_bytes(1280, 720))
+            return Path(output_path)
+
+        with patch.object(
+            run_thumbnail_generator.PollinationsThumbnailGenerator,
+            "generate_thumbnail",
+            side_effect=RuntimeError("Pollinations 502 timeout"),
+        ), patch.object(
+            run_thumbnail_generator.PROVIDERS["reuse"],
+            "generate_thumbnail",
+            autospec=True,
+            side_effect=_fake_reuse,
+        ), patch("sys.argv", [
+            "run_thumbnail_generator.py",
+            "--input", str(decision_file),
+            "--provider", "pollinations",
+            "--language", "te-IN",
+        ]):
+            run_thumbnail_generator.main()
+
+        saved_meta = list(self.thumbnail_dir.glob("thumbnail_metadata_*.json"))
+        self.assertEqual(len(saved_meta), 1)
+        meta_data = json.loads(saved_meta[0].read_text(encoding="utf-8"))
+        self.assertEqual(meta_data["provider"], "reuse")
+
 
 if __name__ == "__main__":
     unittest.main()
