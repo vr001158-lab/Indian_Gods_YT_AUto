@@ -1158,9 +1158,15 @@ def synthesize_telugu_brief(topic: str, deity_hint: str = "") -> dict[str, Any]:
         if hint_clean.lower() == k.lower() and k not in candidate_keys:
             candidate_keys.append(k)
 
+    def _kw_matches(kw: str) -> bool:
+        kw_low = kw.lower()
+        if kw_low.isascii() and kw_low.replace(" ", "").isalnum():
+            return bool(re.search(r"\b" + re.escape(kw_low) + r"\b", topic_lower))
+        return kw_low in topic_lower or kw in topic
+
     for k in candidate_keys:
         keywords = TELUGU_BLUEPRINT_KEYWORDS.get(k, [])
-        if any(kw in topic_lower or kw in topic for kw in keywords):
+        if any(_kw_matches(kw) for kw in keywords):
             blueprint = json.loads(json.dumps(TELUGU_DEITY_BRIEFS[k], ensure_ascii=False))
             return blueprint
 
@@ -1169,7 +1175,7 @@ def synthesize_telugu_brief(topic: str, deity_hint: str = "") -> dict[str, Any]:
     if not candidate_keys:
         # Check other blueprints in case topic directly names them without a candidate hint
         for k, keywords in TELUGU_BLUEPRINT_KEYWORDS.items():
-            if any(kw in topic_lower or kw in topic for kw in keywords):
+            if any(_kw_matches(kw) for kw in keywords):
                 blueprint = json.loads(json.dumps(TELUGU_DEITY_BRIEFS[k], ensure_ascii=False))
                 return blueprint
 
@@ -1181,10 +1187,9 @@ def synthesize_telugu_brief(topic: str, deity_hint: str = "") -> dict[str, Any]:
         subject_te = DEITY_NAME_TE[resolved_key]
 
     from src.script.generator import SPECIFIC_SUBJECT_GROUPS
-    topic_clean_lower = (topic or "").lower()
     specific_subj_te = ""
     for g in SPECIFIC_SUBJECT_GROUPS:
-        if any(kw in topic_clean_lower for kw in g if not any(ord(c) > 127 for c in kw)):
+        if any(_kw_matches(kw) for kw in g if not any(ord(c) > 127 for c in kw)):
             te_candidates = [w for w in g if any(0x0C00 <= ord(c) <= 0x0C7F for c in w)]
             if te_candidates:
                 specific_subj_te = sorted(te_candidates, key=len, reverse=True)[0]

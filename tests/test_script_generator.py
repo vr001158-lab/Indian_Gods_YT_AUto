@@ -737,6 +737,66 @@ class TestScriptCLI(unittest.TestCase):
         self.assertFalse(ok)
         self.assertIn("conflicting story subjects", reason.lower())
 
+    def test_markandeya_and_seed_topics_telugu_semantic_alignment_regression(self):
+        """
+        Regression tests for Run 290 incident:
+        Markandeya and other seed topics translated into Telugu titles must pass
+        check_title_topic_semantic_alignment without false-positive generic-concept rejections.
+        """
+        from src.script.generator import check_title_topic_semantic_alignment
+
+        # Exact Run 290 failing case
+        ok, reason = check_title_topic_semantic_alignment(
+            "The Story of Markandeya How Shiva Defeated Death",
+            "మృత్యువునే జయించిన భక్తి: మార్కండేయ మహర్షి దివ్య కథ",
+            deity_hint="shiva",
+        )
+        self.assertTrue(ok, f"Expected Markandeya Telugu title to match topic, got: {reason}")
+
+        # Other previously uncovered seed topics in Telugu
+        cases = [
+            ("Why Garuda Is Vishnu's Eternal Vahana", "గరుత్మంతుడు విష్ణువుకు వాహనంగా ఎలా మారాడు?", "garuda"),
+            ("Why Lord Shiva Applies Sacred Ash Bhasma on His Entire Body", "శివుడు శరీరమంతా విభూతి భస్మం ఎందుకు ధరిస్తాడు?", "shiva"),
+            ("Why Lord Shiva Manifested as Ardhanarishvara Half Man Half Woman", "అర్ధనారీశ్వర తత్వం: శివశక్తుల ఏకత్వ రహస్యం", "shiva"),
+            ("How Krishna Subdued Kaliya the Giant Water Serpent", "కాళీయ మర్దనం: శ్రీకృష్ణుడు సర్పాన్ని ఎలా అణచివేశాడు?", "krishna"),
+            ("The Unbreakable Friendship of Krishna and Poor Brahmin Sudama", "సుదాముని అటుకులు: స్నేహానికి నిలువెత్తు నిదర్శనం", "krishna"),
+        ]
+        for topic, title, hint in cases:
+            ok, reason = check_title_topic_semantic_alignment(topic, title, deity_hint=hint)
+            self.assertTrue(ok, f"Expected '{title}' to match '{topic}', got: {reason}")
+
+        # Conflicting subject must still be rejected
+        ok, reason = check_title_topic_semantic_alignment(
+            "The Story of Markandeya How Shiva Defeated Death",
+            "వినాయకుడి ఏకదంత రహస్యం మరియు దివ్య కథ",
+            deity_hint="shiva",
+        )
+        self.assertFalse(ok)
+
+        # All 98 seed topics must synthesize cleanly and pass alignment + pre-voice QA without substring collisions
+        from src.research.report import SUGGESTED_TOPICS
+        from src.content.telugu_blueprints import synthesize_telugu_brief, synthesize_telugu_script_from_brief
+        from src.script.script_qa_gate import run_pre_voice_script_qa
+
+        for item in SUGGESTED_TOPICS:
+            topic = item["topic"]
+            deity = item.get("deity", "")
+            brief = synthesize_telugu_brief(topic, deity_hint=deity)
+            script = synthesize_telugu_script_from_brief(brief, content_type="short")
+            script["language_code"] = "te-IN"
+            script["approval_metadata"] = {"selected_topic": topic, "deity": deity, "language_code": "te-IN"}
+            ok, reason = check_title_topic_semantic_alignment(topic, script["title"], deity_hint=deity)
+            self.assertTrue(ok, f"Alignment failed for '{topic}' -> '{script['title']}': {reason}")
+            qa_ok, _, qa_errs = run_pre_voice_script_qa(
+                script,
+                canonical_topic=topic,
+                deity_hint=deity,
+                language_code="te-IN",
+                content_type="short",
+                fail_fast=False,
+            )
+            self.assertTrue(qa_ok, f"Pre-voice QA failed for '{topic}': {qa_errs}")
+
 
 
 # ─────────────────────────────────────────────────────────────────────────────
